@@ -1,0 +1,116 @@
+{
+  "result": {
+    "variant": "interlat_no_comm",
+    "split": "eval_out_of_distribution",
+    "task_id": "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-GarbageCan-424/trial_T20190909_064053_839817/game.tw-pddl",
+    "success": 1,
+    "steps": 8,
+    "valid_actions": 8,
+    "action_validity": 1.0,
+    "actor_rollout_seconds": 4.221138410270214,
+    "communication_seconds": 0.0,
+    "generated_tokens": 317,
+    "communication_length": 0,
+    "communication_bytes": 0,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put two soapbar in garbagecan.",
+      "generated_text": "Thought: I need to locate two soap bars to complete the task. I should start by checking the nearest countertop for any soap bars.\nAction: go to countertop 1",
+      "action": "go to countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at countertop 1. On the countertop 1, you see a candle 1, a soapbar 2, a soapbar 1, a soapbottle 1, and a spraybottle 3.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4516165629029274
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at countertop 1. On the countertop 1, you see a candle 1, a soapbar 2, a soapbar 1, a soapbottle 1, and a spraybottle 3.",
+      "generated_text": "Thought: I see two soap bars on the countertop. I will take soapbar 2 first.\nAction: take soapbar 2 from countertop 1",
+      "action": "take soapbar 2 from countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the soapbar 2 from the countertop 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4194633001461625
+    },
+    {
+      "step": 3,
+      "observation": "Observation: You pick up the soapbar 2 from the countertop 1.",
+      "generated_text": "Thought: I have soapbar 2 in my possession. I need to find a second soap bar to dispose of the first one in the garbage can.\nAction: go to garbagecan 1",
+      "action": "go to garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at garbagecan 1. On the garbagecan 1, you see nothing.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4922989718616009
+    },
+    {
+      "step": 4,
+      "observation": "Observation: You arrive at garbagecan 1. On the garbagecan 1, you see nothing.",
+      "generated_text": "Thought: I am at the garbage can and it is empty, which is perfect for disposing of the soapbar without disturbing anything else.\nAction: put soapbar 2 in/on garbagecan 1",
+      "action": "move soapbar 2 to garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the soapbar 2 to the garbagecan 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5041249645873904
+    },
+    {
+      "step": 5,
+      "observation": "Observation: You move the soapbar 2 to the garbagecan 1.",
+      "generated_text": "Thought: Now that I have disposed of soapbar 2, I need to return to the countertop to retrieve the second soap bar.\nAction: go to countertop 1",
+      "action": "go to countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at countertop 1. On the countertop 1, you see a candle 1, a soapbar 1, a soapbottle 1, and a spraybottle 3.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4510332541540265
+    },
+    {
+      "step": 6,
+      "observation": "Observation: You arrive at countertop 1. On the countertop 1, you see a candle 1, a soapbar 1, a soapbottle 1, and a spraybottle 3.",
+      "generated_text": "Thought: I see soapbar 1 on the countertop. I will take this soap bar as well to complete the task.\nAction: take soapbar 1 from countertop 1",
+      "action": "take soapbar 1 from countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the soapbar 1 from the countertop 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.48444509878754616
+    },
+    {
+      "step": 7,
+      "observation": "Observation: You pick up the soapbar 1 from the countertop 1.",
+      "generated_text": "Thought: I have soapbar 1 in my possession. I need to go back to the garbage can to dispose of it as instructed.\nAction: go to garbagecan 1",
+      "action": "go to garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at garbagecan 1. On the garbagecan 1, you see a soapbar 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4597266521304846
+    },
+    {
+      "step": 8,
+      "observation": "Observation: You arrive at garbagecan 1. On the garbagecan 1, you see a soapbar 2.",
+      "generated_text": "Thought: I am at the garbage can again, and I see the first soapbar I disposed of. I will now put the second soapbar in the garbage can to finish the task.\nAction: put soapbar 1 in/on garbagecan 1",
+      "action": "move soapbar 1 to garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the soapbar 1 to the garbagecan 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.6322774458676577
+    }
+  ]
+}

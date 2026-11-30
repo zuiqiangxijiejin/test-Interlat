@@ -1,0 +1,73 @@
+{
+  "status": "completed",
+  "seed": 42,
+  "model": "Qwen2.5-0.5B-Base",
+  "sender": "Qwen2.5-0.5B-Instruct",
+  "training_samples": 512,
+  "validation_samples": 64,
+  "seen_tasks": 12,
+  "unseen_tasks": 12,
+  "max_environment_steps": 20,
+  "plan_max_new_tokens": 128,
+  "compressed_K": 8,
+  "budget_seconds": 7200,
+  "created_unix": 1796020621.5756254,
+  "deadline_unix": 1796027821.5756257,
+  "scale": "reduced-scale single-seed key comparisons",
+  "epochs": 8,
+  "micro_batch": 2,
+  "gradient_accumulation": 8,
+  "global_batch": 16,
+  "attention": "sdpa",
+  "parameter_dtype": "float32",
+  "autocast": "bfloat16",
+  "actor_lr": 1e-05,
+  "compression_lr": 5e-05,
+  "compression_epochs": 2,
+  "negative_pool_size": 2,
+  "max_text_tokens": 4096,
+  "autocast_cache_policy": {
+    "no_cot": true,
+    "cot_full": true,
+    "interlat": false,
+    "compression": false
+  },
+  "invalid_attempt": "Interlat cache-enabled attempt excluded; see logs/autocast_fix.json",
+  "evaluation_generation": {
+    "max_new_tokens": 96,
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "early_stop": "newline after Action field"
+  },
+  "source_dataset_sha256": "9bc9720466cdbae9da26f60ab61ccdd34ae2d1e8c9f1b2ca5a1acb6606f66972",
+  "lr_schedule": "constant, no warmup",
+  "weight_decay": 0.0,
+  "max_gradient_norm": 1.0,
+  "step_loss_definition": "last micro-batch loss at each optimizer update",
+  "validation_ce_definition": "mean of per-trajectory masked next-token cross-entropies",
+  "selection_rule": "minimum validation CE for actors; minimum composite validation loss for compressed sender",
+  "random_policy_note": "legal-command oracle control; LLM agents do not receive legal-command lists",
+  "evaluation_count_reason": "2 per task category in each split; reduced to stay within 2h after command-version compatibility fix",
+  "command_adapter": "put OBJECT in/on|in|on|into RECEPTACLE -> move OBJECT to RECEPTACLE; uniform, deterministic, no oracle choice",
+  "evaluation_variants": [
+    "no_cot",
+    "cot_full",
+    "interlat_full",
+    "compressed_after",
+    "interlat_no_comm",
+    "latent_truncated_k8"
+  ],
+  "evaluation_scope_note": "Four primary conditions; auxiliary actor-no-communication and paper Table 3 untrained raw-latent prefix truncation to K8. Untrained Base compressor removed.",
+  "primary_variants": [
+    "no_cot",
+    "cot_full",
+    "interlat_full",
+    "compressed_after"
+  ],
+  "auxiliary_variants": [
+    "interlat_no_comm",
+    "latent_truncated_k8"
+  ],
+  "completed_unix": 1796026540.0516696
+}

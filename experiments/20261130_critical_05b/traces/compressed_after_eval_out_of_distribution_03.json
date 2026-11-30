@@ -1,0 +1,92 @@
+{
+  "result": {
+    "variant": "compressed_after",
+    "split": "eval_out_of_distribution",
+    "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+    "success": 1,
+    "steps": 6,
+    "valid_actions": 6,
+    "action_validity": 1.0,
+    "actor_rollout_seconds": 3.4350875383242965,
+    "communication_seconds": 0.11243628803640604,
+    "generated_tokens": 228,
+    "communication_length": 8,
+    "communication_bytes": 28672,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: clean some soapbar and put it in countertop.",
+      "generated_text": "Thought: I need to locate a soapbar to clean. The task description mentions various items in the room, but I should focus on finding a soapbar first.\nAction: go to toilet 1",
+      "action": "go to toilet 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at toilet 1. On the toilet 1, you see a soapbar 2, and a soapbottle 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5738076781854033
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at toilet 1. On the toilet 1, you see a soapbar 2, and a soapbottle 2.",
+      "generated_text": "Thought: I see a soapbar on the toilet. I should pick it up to clean it.\nAction: take soapbar 2 from toilet 1",
+      "action": "take soapbar 2 from toilet 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the soapbar 2 from the toilet 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4467294104397297
+    },
+    {
+      "step": 3,
+      "observation": "Observation: You pick up the soapbar 2 from the toilet 1.",
+      "generated_text": "Thought: Now that I have the soapbar, I need to find a place to clean it. The sink is the best place for this task.\nAction: go to sinkbasin 1",
+      "action": "go to sinkbasin 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5730435121804476
+    },
+    {
+      "step": 4,
+      "observation": "Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+      "generated_text": "Thought: The sink is empty, which is perfect for cleaning the soapbar without any obstructions.\nAction: clean soapbar 2 with sinkbasin 1",
+      "action": "clean soapbar 2 with sinkbasin 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You clean the soapbar 2 using the sinkbasin 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.473214628174901
+    },
+    {
+      "step": 5,
+      "observation": "Observation: You clean the soapbar 2 using the sinkbasin 1.",
+      "generated_text": "Thought: The soapbar is now clean. I need to return to the countertop to place the soapbar there as instructed.\nAction: go to countertop 1",
+      "action": "go to countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at countertop 1. On the countertop 1, you see a soapbar 1, and a spraybottle 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4862994458526373
+    },
+    {
+      "step": 6,
+      "observation": "Observation: You arrive at countertop 1. On the countertop 1, you see a soapbar 1, and a spraybottle 1.",
+      "generated_text": "Thought: I see there is already a soapbar on the countertop. I should place the clean soapbar I have just cleaned here to complete the task.\nAction: put soapbar 2 in/on countertop 1",
+      "action": "move soapbar 2 to countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the soapbar 2 to the countertop 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.6479496341198683
+    }
+  ]
+}

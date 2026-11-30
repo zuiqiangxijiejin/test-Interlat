@@ -1,0 +1,68 @@
+[
+  {
+    "path": "checkpoints/compressed/latent_bridge.pt",
+    "bytes": 3224601,
+    "sha256": "b400defbfb7e01bb32f741e0a08387d408465e9fcd74d7b090cabf89228499eb",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/compressed/model.safetensors",
+    "bytes": 1975202960,
+    "sha256": "82d828b54ab5347c0190ce17fcfe0d36f29650be80ecf071dceccc942696363e",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/compression_initial_bridge.pt",
+    "bytes": 3224667,
+    "sha256": "dc91aa76e18ff2990f426262249fa166a6df3eca56e92ce0089821e55bd05790",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/cot_full/hidden_mha_state.pt",
+    "bytes": 19316793,
+    "sha256": "b877b271a1925bc3e300591b269a46aa4172ffcb90cc3516a9ada7d19bc29d4a",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/cot_full/model.safetensors",
+    "bytes": 1975202960,
+    "sha256": "46390b3430f27089b2a3484e52f1294d817b23b1af27e7890b3976908db0dc1a",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/interlat/hidden_mha_state.pt",
+    "bytes": 19316793,
+    "sha256": "f9ada101cbf3f2fa5ea5718cd96daef88193f837164d9688441b8c85faf08d24",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/interlat/model.safetensors",
+    "bytes": 1975202960,
+    "sha256": "f0cd3891a9e929df67f6fe1d01749e31ecd50343ec6de4fd40c43a5f1e798dd7",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/interlat_invalid_cache_attempt/hidden_mha_state.pt",
+    "bytes": 19316793,
+    "sha256": "85e7edd42c5948a989b956bdf018427d39825ca0cbfe8c91a115b193e5e1342e",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/interlat_invalid_cache_attempt/model.safetensors",
+    "bytes": 1975202960,
+    "sha256": "4d4343a750924690debcbeb5d108d315a2842b9001d057cac82dd8ab38cc10f3",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/no_cot/hidden_mha_state.pt",
+    "bytes": 19316793,
+    "sha256": "b877b271a1925bc3e300591b269a46aa4172ffcb90cc3516a9ada7d19bc29d4a",
+    "storage": "server only; excluded from GitHub at user request"
+  },
+  {
+    "path": "checkpoints/no_cot/model.safetensors",
+    "bytes": 1975202960,
+    "sha256": "dfa7abd6477f718857c76ebe7a025b95918bda4a565c2b0abfefa77c24e93b23",
+    "storage": "server only; excluded from GitHub at user request"
+  }
+]

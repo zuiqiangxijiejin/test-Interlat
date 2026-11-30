@@ -1,0 +1,12 @@
+{
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA RTX 6000D",
+  "gpu_memory_bytes": 89173721088,
+  "cpu_affinity_count": 208,
+  "/sys/fs/cgroup/memory.max": "128849018880",
+  "/sys/fs/cgroup/cpu.max": "2500000 100000",
+  "nvidia_smi": "NVIDIA RTX 6000D, 590.44.01, 85651 MiB"
+}

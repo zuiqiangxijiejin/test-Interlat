@@ -1,0 +1,68 @@
+{
+  "result": {
+    "variant": "latent_truncated_k8",
+    "split": "eval_out_of_distribution",
+    "task_id": "json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004404_604165/game.tw-pddl",
+    "success": 1,
+    "steps": 4,
+    "valid_actions": 4,
+    "action_validity": 1.0,
+    "actor_rollout_seconds": 2.007180716842413,
+    "communication_seconds": 0.09237373992800713,
+    "generated_tokens": 152,
+    "communication_length": 8,
+    "communication_bytes": 28672,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put a soapbottle in toilet.",
+      "generated_text": "Thought: I need to locate a soapbottle to complete the task of putting it in the toilet. The first step is to find a soapbottle, which I can see is on the countertop.\nAction: go to countertop 1",
+      "action": "go to countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at countertop 1. On the countertop 1, you see a soapbottle 1, and a spraybottle 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.6194418510422111
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at countertop 1. On the countertop 1, you see a soapbottle 1, and a spraybottle 2.",
+      "generated_text": "Thought: I see a soapbottle on the countertop. I should pick it up to move it to the toilet as instructed.\nAction: take soapbottle 1 from countertop 1",
+      "action": "take soapbottle 1 from countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the soapbottle 1 from the countertop 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.49700379744172096
+    },
+    {
+      "step": 3,
+      "observation": "Observation: You pick up the soapbottle 1 from the countertop 1.",
+      "generated_text": "Thought: I need to move to the toilet to place the soapbottle there as per the task.\nAction: go to toilet 1",
+      "action": "go to toilet 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at toilet 1. On the toilet 1, you see a soapbar 2, and a toiletpaper 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.35179123003035784
+    },
+    {
+      "step": 4,
+      "observation": "Observation: You arrive at toilet 1. On the toilet 1, you see a soapbar 2, and a toiletpaper 2.",
+      "generated_text": "Thought: I should place the soapbottle on the toilet, completing the task.\nAction: put soapbottle 1 in/on toilet 1",
+      "action": "move soapbottle 1 to toilet 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the soapbottle 1 to the toilet 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.3785747308284044
+    }
+  ]
+}

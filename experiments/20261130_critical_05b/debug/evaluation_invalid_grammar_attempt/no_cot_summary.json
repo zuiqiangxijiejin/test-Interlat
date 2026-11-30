@@ -1,0 +1,26 @@
+{
+  "variant": "no_cot",
+  "seconds": 421.3607529858127,
+  "peak_allocated_GiB": 2.8847603797912598,
+  "peak_reserved_GiB": 3.2734375,
+  "splits": {
+    "eval_in_distribution": {
+      "tasks": 20,
+      "successes": 1,
+      "success_rate": 0.05,
+      "mean_steps": 19.2,
+      "action_validity": 0.7734375,
+      "mean_actor_seconds": 9.296461835736409,
+      "mean_communication_seconds": 0.0
+    },
+    "eval_out_of_distribution": {
+      "tasks": 20,
+      "successes": 2,
+      "success_rate": 0.1,
+      "mean_steps": 18.8,
+      "action_validity": 0.675531914893617,
+      "mean_actor_seconds": 9.151446518208832,
+      "mean_communication_seconds": 0.0
+    }
+  }
+}

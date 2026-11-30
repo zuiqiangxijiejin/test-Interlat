@@ -1,0 +1,152 @@
+{
+  "result": {
+    "variant": "interlat_no_comm",
+    "split": "eval_in_distribution",
+    "task_id": "json_2.1.1/valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl",
+    "success": 1,
+    "steps": 11,
+    "valid_actions": 11,
+    "action_validity": 1.0,
+    "actor_rollout_seconds": 5.302907696925104,
+    "communication_seconds": 0.0,
+    "generated_tokens": 389,
+    "communication_length": 0,
+    "communication_bytes": 0,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.\n\nYour task is to: put a book in sofa.",
+      "generated_text": "Thought: The task requires me to place a book in the sofa. I need to locate a book first. The sofa is a common place for books, so I should check there first.\nAction: go to sofa 1",
+      "action": "go to sofa 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5608789985999465
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1.",
+      "generated_text": "Thought: I see a keychain on the sofa, but no book. I need to find a book. The dresser is a common place for books, so I should check there next.\nAction: go to dresser 1",
+      "action": "go to dresser 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at dresser 1. On the dresser 1, you see a creditcard 1, a remotecontrol 3, a remotecontrol 1, a statue 1, and a television 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5589773450046778
+    },
+    {
+      "step": 3,
+      "observation": "Observation: You arrive at dresser 1. On the dresser 1, you see a creditcard 1, a remotecontrol 3, a remotecontrol 1, a statue 1, and a television 1.",
+      "generated_text": "Thought: The dresser does not have a book, but there are other items. I should continue searching for a book elsewhere.\nAction: go to drawer 1",
+      "action": "go to drawer 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at drawer 1. The drawer 1 is closed.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.405736418440938
+    },
+    {
+      "step": 4,
+      "observation": "Observation: You arrive at drawer 1. The drawer 1 is closed.",
+      "generated_text": "Thought: The drawer is closed. I need to open it to see if there is a book inside.\nAction: open drawer 1",
+      "action": "open drawer 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You open the drawer 1. The drawer 1 is open. In it, you see nothing.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.34263764787465334
+    },
+    {
+      "step": 5,
+      "observation": "Observation: You open the drawer 1. The drawer 1 is open. In it, you see nothing.",
+      "generated_text": "Thought: The drawer is empty. I should close it and keep looking for a book.\nAction: close drawer 1",
+      "action": "close drawer 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You close the drawer 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.30658259242773056
+    },
+    {
+      "step": 6,
+      "observation": "Observation: You close the drawer 1.",
+      "generated_text": "Thought: I need to continue searching for a book. The next logical place to look for a book would be on the side tables.\nAction: go to sidetable 1",
+      "action": "go to sidetable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sidetable 1. On the sidetable 1, you see a houseplant 1, a pen 2, a pen 1, a pencil 1, and a remotecontrol 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.49837685097008944
+    },
+    {
+      "step": 7,
+      "observation": "Observation: You arrive at sidetable 1. On the sidetable 1, you see a houseplant 1, a pen 2, a pen 1, a pencil 1, and a remotecontrol 2.",
+      "generated_text": "Thought: There is no book on sidetable 1, but there are other items. I should check the other side tables for a book.\nAction: go to sidetable 2",
+      "action": "go to sidetable 2",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sidetable 2. On the sidetable 2, you see a laptop 1, a pencil 3, and a statue 3.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.48527741339057684
+    },
+    {
+      "step": 8,
+      "observation": "Observation: You arrive at sidetable 2. On the sidetable 2, you see a laptop 1, a pencil 3, and a statue 3.",
+      "generated_text": "Thought: Sidetable 2 does not have a book. I should check the last side table for a book.\nAction: go to sidetable 3",
+      "action": "go to sidetable 3",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sidetable 3. On the sidetable 3, you see a book 1, a pen 3, a tissuebox 3, and a tissuebox 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.39463259745389223
+    },
+    {
+      "step": 9,
+      "observation": "Observation: You arrive at sidetable 3. On the sidetable 3, you see a book 1, a pen 3, a tissuebox 3, and a tissuebox 2.",
+      "generated_text": "Thought: I found a book on sidetable 3. I need to take it so I can place it on the sofa as instructed.\nAction: take book 1 from sidetable 3",
+      "action": "take book 1 from sidetable 3",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the book 1 from the sidetable 3.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4961119554936886
+    },
+    {
+      "step": 10,
+      "observation": "Observation: You pick up the book 1 from the sidetable 3.",
+      "generated_text": "Thought: Now that I have the book, I need to return to the sofa to complete the task.\nAction: go to sofa 1",
+      "action": "go to sofa 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.36273369658738375
+    },
+    {
+      "step": 11,
+      "observation": "Observation: You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1.",
+      "generated_text": "Thought: I am at the sofa with the book. I should place the book on the sofa to finish the task.\nAction: put book 1 in/on sofa 1",
+      "action": "move book 1 to sofa 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the book 1 to the sofa 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.4426049133762717
+    }
+  ]
+}

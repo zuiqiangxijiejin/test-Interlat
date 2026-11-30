@@ -1,0 +1,184 @@
+diff --git a/compression_training/compress.py b/compression_training/compress.py
+index 5103698..c8403e6 100644
+--- a/compression_training/compress.py
++++ b/compression_training/compress.py
+@@ -269,6 +269,11 @@ class StudentOverTeacher(nn.Module):
+         if hasattr(self.student_lm, "gradient_checkpointing_enable"):
+             self.student_lm.gradient_checkpointing_enable(**kwargs)
+ 
++    def train(self, mode=True):
++        super().train(mode)
++        self.teacher.eval()
++        return self
++
+     def gradient_checkpointing_disable(self):
+         if hasattr(self.student_lm, "gradient_checkpointing_disable"):
+             self.student_lm.gradient_checkpointing_disable()
+@@ -376,7 +381,7 @@ class StudentOverTeacher(nn.Module):
+             ctx_ids = torch.cat([require_ids, input_ids[b:b + 1, :pos]], dim=1)
+             ctx_attn = torch.cat([torch.ones_like(require_ids), attention_mask[b:b + 1, :pos]], dim=1)
+ 
+-            ctx_out = self.student_lm(
++            ctx_out = self.student_lm.model(
+                 input_ids=ctx_ids,
+                 attention_mask=ctx_attn,
+                 use_cache=True,
+@@ -390,9 +395,9 @@ class StudentOverTeacher(nn.Module):
+             zs = []
+             for _ in range(self.K):
+                 position_ids = torch.tensor([[past_len]], device=ctx_ids.device, dtype=torch.long)
+-                out_k = self.student_lm(
++                out_k = self.student_lm.model(
+                     inputs_embeds=step_in,
+-                    attention_mask=torch.ones_like(position_ids),
++                    attention_mask=torch.ones((1, past_len + 1), device=ctx_ids.device, dtype=torch.long),
+                     past_key_values=past_kv,
+                     position_ids=position_ids,
+                     use_cache=True,
+@@ -437,10 +442,7 @@ class StudentOverTeacher(nn.Module):
+             if isinstance(z, torch.Tensor) and z.dim() == 3:
+                 z = z[0]
+             z = z.to(device=device, dtype=dtype)
+-            if z.size(0) >= self.K:
+-                z = z[: self.K]
+-            else:
+-                z = z.repeat((self.K + z.size(0) - 1) // z.size(0), 1)[: self.K]
++            # Keep the full reference message. K limits only the student path.
+             with torch.no_grad():
+                 z = self.process_hidden_state(z)
+             z_data_list.append(z)
+@@ -470,29 +472,27 @@ class StudentOverTeacher(nn.Module):
+             )
+ 
+         # ===== Uncertainty-weighted KL =====
+-        win_AD, win_B = self._build_window_masks(label_A, labels, human_end_positions, self.window_len)
+-
+-        logits_B = out_B.logits.detach()
+-        logits_D = out_D.logits.detach()
+-
++        # Align next-token distributions by supervised target order. Messages
++        # have different lengths, so their absolute sequence indices differ.
++        def selected_logits(out, target):
++            selected = []
++            for b in range(target.size(0)):
++                idx = (target[b, 1:] != IGNORE).nonzero().flatten()[:self.window_len]
++                if idx.numel():
++                    selected.append(out.logits[b, idx].float())
++            if not selected:
++                raise ValueError('No supervised tokens in compression batch')
++            return torch.cat(selected, dim=0)
++
++        logits_A = selected_logits(out_A, label_A)
++        logits_D = selected_logits(out_D, label_D).detach()
++        logits_B = selected_logits(out_B, labels).detach()
++        if not (logits_A.shape == logits_D.shape == logits_B.shape):
++            raise ValueError('Compression target alignment mismatch')
+         pB = F.softmax(logits_B, dim=-1)
+         pD = F.softmax(logits_D, dim=-1)
+-
+-        ent_B = -(pB * (pB.clamp_min(1e-6)).log()).sum(-1)
+-        ent_D = -(pD * (pD.clamp_min(1e-6)).log()).sum(-1)
+-
+-        sup_AD = (label_A != IGNORE) & win_AD
+-        sup_B = (labels != IGNORE) & win_B
+-
+-        ent_B_flat = ent_B[sup_B]
+-        ent_D_flat = ent_D[sup_AD]
+-
+-        if ent_B_flat.numel() == 0 or ent_D_flat.numel() == 0 or ent_B_flat.numel() != ent_D_flat.numel():
+-            sup_AD = (label_A != IGNORE)
+-            sup_B = (labels != IGNORE)
+-            ent_B_flat = ent_B[sup_B]
+-            ent_D_flat = ent_D[sup_AD]
+-
++        ent_B_flat = -(pB * pB.clamp_min(1e-6).log()).sum(-1)
++        ent_D_flat = -(pD * pD.clamp_min(1e-6).log()).sum(-1)
+         dU = ent_B_flat - ent_D_flat
+         w_raw = torch.relu(dU).float()
+         if (w_raw > 0).any():
+@@ -502,14 +502,13 @@ class StudentOverTeacher(nn.Module):
+         W_unc_flat = (w_raw / den).detach()
+ 
+         Ttemp = self.T
+-        logits_A = out_A.logits
+         log_p_t = F.log_softmax(logits_D / Ttemp, dim=-1)
+         log_p_s = F.log_softmax(logits_A / Ttemp, dim=-1)
+         p_t = log_p_t.exp()
+ 
+-        log_p_t_tok = log_p_t[sup_AD]
+-        log_p_s_tok = log_p_s[sup_AD]
+-        p_t_tok = p_t[sup_AD]
++        log_p_t_tok = log_p_t
++        log_p_s_tok = log_p_s
++        p_t_tok = p_t
+ 
+         if p_t_tok.numel() == 0:
+             L_kl_unc = logits_A.new_tensor(0.0)
+diff --git a/core_training/hidden_model/custom_model.py b/core_training/hidden_model/custom_model.py
+index 924c8a3..3bcd8f6 100644
+--- a/core_training/hidden_model/custom_model.py
++++ b/core_training/hidden_model/custom_model.py
+@@ -506,6 +506,17 @@ class ModelWithInsertedHiddenState(nn.Module):
+             fuse_delta=True,
+             **kwargs
+     ):
++        # Compression already assembles the latent-conditioned embeddings. In
++        # this path there are no raw latents/plans to insert a second time.
++        if plans is None and prepended_hidden_states is None:
++            return self.base_model(
++                input_ids=input_ids, attention_mask=attention_mask,
++                past_key_values=past_key_values, inputs_embeds=inputs_embeds,
++                labels=labels, use_cache=use_cache,
++                output_attentions=output_attentions,
++                output_hidden_states=output_hidden_states,
++                return_dict=return_dict, **kwargs,
++            )
+         emb_weight = self.base_model.get_input_embeddings().weight
+         device = emb_weight.device
+         model_dtype = emb_weight.dtype
+@@ -618,6 +629,15 @@ class ModelWithInsertedHiddenState(nn.Module):
+                          + self.plan_similarity_weight * plan_similarity_loss \
+                          + self.random_contrast_weight * random_contrast_loss
+ 
++            self.demo_loss_components = {
++                'ce': float(ce_loss_only.item()),
++                'align': float(plan_similarity_loss.detach().item()),
++                'separation': float(random_contrast_loss.detach().item()),
++                'total': float(total_loss.detach().item()),
++                'align_weight': float(self.plan_similarity_weight),
++                'separation_weight': float(self.random_contrast_weight),
++            }
++
+             self._current_loss = total_loss
+ 
+             if not self.training:
+diff --git a/data_collection/alfworld_collection.py b/data_collection/alfworld_collection.py
+index d9d8752..df86d4f 100644
+--- a/data_collection/alfworld_collection.py
++++ b/data_collection/alfworld_collection.py
+@@ -45,7 +45,7 @@ all_data = []
+ def save_train_data(task, task_id, plan, hidden_state):
+     """Collect task, task_id, and hidden_state for each sample into a global list"""
+     # Convert to numpy and squeeze shape (assume hidden_state shape is [1, 64, 3584])
+-    hidden_np = hidden_state.cpu().numpy().squeeze(0)  # shape: [64, 3584]
++    hidden_np = hidden_state.detach().float().cpu().numpy().squeeze(0)  # shape: [64, 3584]
+ 
+     entry = {
+         "task": task,
+@@ -55,6 +55,7 @@ def save_train_data(task, task_id, plan, hidden_state):
+     }
+ 
+     all_data.append(entry)
++    print(json.dumps({"event":"hidden_collected","task_id":str(task_id),"shape":list(hidden_np.shape),"device":str(hidden_state.device)}),flush=True)
+     return None
+ 
+ def convert_to_hf_dataset(data, output_dir="final_output"):
+@@ -304,7 +305,7 @@ def infer_chain(model, tokenizer, task, task_id, device, args):
+     plan = generated_text1
+     print(f"Agent 1 output: {generated_text1}")
+ 
+-    save_train_data(task=task, task_id=task_id, plan=plan, hidden_state=hidden_state)
++    save_train_data(task=task, task_id=task_id, plan=plan, hidden_state=hidden_seq.unsqueeze(0))
+ 
+     return hidden_state
+ 

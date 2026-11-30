@@ -1,0 +1,68 @@
+{
+  "result": {
+    "variant": "no_cot",
+    "split": "eval_in_distribution",
+    "task_id": "json_2.1.1/valid_seen/look_at_obj_in_light-AlarmClock-None-DeskLamp-323/trial_T20190909_044715_250790/game.tw-pddl",
+    "success": 1,
+    "steps": 4,
+    "valid_actions": 4,
+    "action_validity": 1.0,
+    "actor_rollout_seconds": 2.1551039963960648,
+    "communication_seconds": 0.0,
+    "generated_tokens": 157,
+    "communication_length": 0,
+    "communication_bytes": 0,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a sidetable 2, and a sidetable 1.\n\nYour task is to: look at alarmclock under the desklamp.",
+      "generated_text": "Thought: The task requires me to look at an alarm clock under the desklamp. First, I need to locate the desklamp to determine where I might find the alarm clock.\nAction: go to sidetable 1",
+      "action": "go to sidetable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sidetable 1. On the sidetable 1, you see a alarmclock 3, a cd 3, a cellphone 2, and a pen 3.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5805357350036502
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at sidetable 1. On the sidetable 1, you see a alarmclock 3, a cd 3, a cellphone 2, and a pen 3.",
+      "generated_text": "Thought: I see an alarm clock on the sidetable. I need to pick it up so I can examine it under the desklamp as instructed.\nAction: take alarmclock 3 from sidetable 1",
+      "action": "take alarmclock 3 from sidetable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the alarmclock 3 from the sidetable 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5423313053324819
+    },
+    {
+      "step": 3,
+      "observation": "Observation: You pick up the alarmclock 3 from the sidetable 1.",
+      "generated_text": "Thought: I'm heading to the desk where the desklamp is located to complete the task.\nAction: go to desk 1",
+      "action": "go to desk 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at desk 1. On the desk 1, you see a alarmclock 2, a book 1, a bowl 1, a cd 2, a desklamp 1, a mug 2, a mug 1, a pen 2, and a pen 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.3478059209883213
+    },
+    {
+      "step": 4,
+      "observation": "Observation: You arrive at desk 1. On the desk 1, you see a alarmclock 2, a book 1, a bowl 1, a cd 2, a desklamp 1, a mug 2, a mug 1, a pen 2, and a pen 1.",
+      "generated_text": "Thought: I see the desklamp on the desk. I should use the desklamp to illuminate the alarm clock for a better examination.\nAction: use desklamp 1",
+      "action": "use desklamp 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You turn on the desklamp 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.4661016119644046
+    }
+  ]
+}

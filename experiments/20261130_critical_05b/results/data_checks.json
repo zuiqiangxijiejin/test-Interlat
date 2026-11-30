@@ -1,0 +1,4034 @@
+[
+  {
+    "id": "alfworld_2988",
+    "hidden_length": 128,
+    "source_length": 1811,
+    "supervised_tokens": 668,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_509",
+    "hidden_length": 128,
+    "source_length": 1862,
+    "supervised_tokens": 714,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_111",
+    "hidden_length": 128,
+    "source_length": 1059,
+    "supervised_tokens": 308,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3465",
+    "hidden_length": 128,
+    "source_length": 922,
+    "supervised_tokens": 297,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1279",
+    "hidden_length": 128,
+    "source_length": 1314,
+    "supervised_tokens": 494,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1140",
+    "hidden_length": 128,
+    "source_length": 1243,
+    "supervised_tokens": 360,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1039",
+    "hidden_length": 128,
+    "source_length": 1248,
+    "supervised_tokens": 363,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_648",
+    "hidden_length": 128,
+    "source_length": 705,
+    "supervised_tokens": 146,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3440",
+    "hidden_length": 128,
+    "source_length": 757,
+    "supervised_tokens": 206,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_468",
+    "hidden_length": 128,
+    "source_length": 1389,
+    "supervised_tokens": 427,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3163",
+    "hidden_length": 128,
+    "source_length": 1109,
+    "supervised_tokens": 399,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3459",
+    "hidden_length": 128,
+    "source_length": 888,
+    "supervised_tokens": 247,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2559",
+    "hidden_length": 128,
+    "source_length": 1419,
+    "supervised_tokens": 497,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_396",
+    "hidden_length": 128,
+    "source_length": 743,
+    "supervised_tokens": 177,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2770",
+    "hidden_length": 128,
+    "source_length": 1542,
+    "supervised_tokens": 563,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1972",
+    "hidden_length": 128,
+    "source_length": 1062,
+    "supervised_tokens": 363,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_144",
+    "hidden_length": 128,
+    "source_length": 1087,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_135",
+    "hidden_length": 128,
+    "source_length": 693,
+    "supervised_tokens": 158,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_428",
+    "hidden_length": 128,
+    "source_length": 1136,
+    "supervised_tokens": 267,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1019",
+    "hidden_length": 128,
+    "source_length": 1226,
+    "supervised_tokens": 489,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1080",
+    "hidden_length": 128,
+    "source_length": 1253,
+    "supervised_tokens": 475,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2366",
+    "hidden_length": 128,
+    "source_length": 1025,
+    "supervised_tokens": 249,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2824",
+    "hidden_length": 128,
+    "source_length": 915,
+    "supervised_tokens": 272,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_117",
+    "hidden_length": 128,
+    "source_length": 746,
+    "supervised_tokens": 190,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2633",
+    "hidden_length": 128,
+    "source_length": 1040,
+    "supervised_tokens": 313,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_928",
+    "hidden_length": 128,
+    "source_length": 686,
+    "supervised_tokens": 135,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3347",
+    "hidden_length": 128,
+    "source_length": 704,
+    "supervised_tokens": 164,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3035",
+    "hidden_length": 128,
+    "source_length": 926,
+    "supervised_tokens": 268,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3275",
+    "hidden_length": 128,
+    "source_length": 1052,
+    "supervised_tokens": 282,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2558",
+    "hidden_length": 128,
+    "source_length": 1128,
+    "supervised_tokens": 437,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1960",
+    "hidden_length": 128,
+    "source_length": 1045,
+    "supervised_tokens": 304,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1026",
+    "hidden_length": 128,
+    "source_length": 736,
+    "supervised_tokens": 156,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2099",
+    "hidden_length": 128,
+    "source_length": 955,
+    "supervised_tokens": 291,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2765",
+    "hidden_length": 128,
+    "source_length": 768,
+    "supervised_tokens": 190,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1294",
+    "hidden_length": 128,
+    "source_length": 1174,
+    "supervised_tokens": 350,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_27",
+    "hidden_length": 128,
+    "source_length": 1023,
+    "supervised_tokens": 331,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_745",
+    "hidden_length": 128,
+    "source_length": 1085,
+    "supervised_tokens": 333,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3262",
+    "hidden_length": 128,
+    "source_length": 726,
+    "supervised_tokens": 170,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1976",
+    "hidden_length": 128,
+    "source_length": 1351,
+    "supervised_tokens": 541,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1592",
+    "hidden_length": 128,
+    "source_length": 1257,
+    "supervised_tokens": 499,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1293",
+    "hidden_length": 128,
+    "source_length": 706,
+    "supervised_tokens": 154,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_724",
+    "hidden_length": 128,
+    "source_length": 675,
+    "supervised_tokens": 139,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1003",
+    "hidden_length": 128,
+    "source_length": 1925,
+    "supervised_tokens": 793,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1575",
+    "hidden_length": 128,
+    "source_length": 906,
+    "supervised_tokens": 266,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_467",
+    "hidden_length": 128,
+    "source_length": 861,
+    "supervised_tokens": 246,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_424",
+    "hidden_length": 128,
+    "source_length": 1114,
+    "supervised_tokens": 312,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1776",
+    "hidden_length": 128,
+    "source_length": 1405,
+    "supervised_tokens": 582,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_443",
+    "hidden_length": 128,
+    "source_length": 1446,
+    "supervised_tokens": 536,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1680",
+    "hidden_length": 128,
+    "source_length": 889,
+    "supervised_tokens": 208,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1609",
+    "hidden_length": 128,
+    "source_length": 801,
+    "supervised_tokens": 229,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2831",
+    "hidden_length": 128,
+    "source_length": 1009,
+    "supervised_tokens": 259,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1226",
+    "hidden_length": 128,
+    "source_length": 2140,
+    "supervised_tokens": 886,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_193",
+    "hidden_length": 128,
+    "source_length": 2034,
+    "supervised_tokens": 748,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3408",
+    "hidden_length": 128,
+    "source_length": 784,
+    "supervised_tokens": 207,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2149",
+    "hidden_length": 128,
+    "source_length": 962,
+    "supervised_tokens": 266,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2514",
+    "hidden_length": 128,
+    "source_length": 1170,
+    "supervised_tokens": 436,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_577",
+    "hidden_length": 128,
+    "source_length": 1664,
+    "supervised_tokens": 668,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1769",
+    "hidden_length": 128,
+    "source_length": 737,
+    "supervised_tokens": 198,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_353",
+    "hidden_length": 128,
+    "source_length": 1482,
+    "supervised_tokens": 483,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2593",
+    "hidden_length": 128,
+    "source_length": 979,
+    "supervised_tokens": 284,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1366",
+    "hidden_length": 128,
+    "source_length": 1112,
+    "supervised_tokens": 355,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2941",
+    "hidden_length": 128,
+    "source_length": 1064,
+    "supervised_tokens": 254,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2899",
+    "hidden_length": 128,
+    "source_length": 1024,
+    "supervised_tokens": 293,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1693",
+    "hidden_length": 128,
+    "source_length": 1717,
+    "supervised_tokens": 715,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2708",
+    "hidden_length": 128,
+    "source_length": 806,
+    "supervised_tokens": 181,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_899",
+    "hidden_length": 128,
+    "source_length": 2361,
+    "supervised_tokens": 933,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3292",
+    "hidden_length": 128,
+    "source_length": 1286,
+    "supervised_tokens": 465,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_312",
+    "hidden_length": 128,
+    "source_length": 792,
+    "supervised_tokens": 270,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_203",
+    "hidden_length": 128,
+    "source_length": 877,
+    "supervised_tokens": 263,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3085",
+    "hidden_length": 128,
+    "source_length": 1505,
+    "supervised_tokens": 592,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1058",
+    "hidden_length": 128,
+    "source_length": 821,
+    "supervised_tokens": 241,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1350",
+    "hidden_length": 128,
+    "source_length": 750,
+    "supervised_tokens": 193,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_359",
+    "hidden_length": 128,
+    "source_length": 965,
+    "supervised_tokens": 329,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1081",
+    "hidden_length": 128,
+    "source_length": 1568,
+    "supervised_tokens": 596,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_462",
+    "hidden_length": 128,
+    "source_length": 1167,
+    "supervised_tokens": 411,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3502",
+    "hidden_length": 128,
+    "source_length": 1227,
+    "supervised_tokens": 431,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3509",
+    "hidden_length": 128,
+    "source_length": 1038,
+    "supervised_tokens": 279,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2120",
+    "hidden_length": 128,
+    "source_length": 668,
+    "supervised_tokens": 166,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2970",
+    "hidden_length": 128,
+    "source_length": 1250,
+    "supervised_tokens": 443,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1707",
+    "hidden_length": 128,
+    "source_length": 1196,
+    "supervised_tokens": 361,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_762",
+    "hidden_length": 128,
+    "source_length": 853,
+    "supervised_tokens": 268,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1732",
+    "hidden_length": 128,
+    "source_length": 1084,
+    "supervised_tokens": 339,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1663",
+    "hidden_length": 128,
+    "source_length": 2768,
+    "supervised_tokens": 1150,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_976",
+    "hidden_length": 128,
+    "source_length": 2118,
+    "supervised_tokens": 950,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3130",
+    "hidden_length": 128,
+    "source_length": 1264,
+    "supervised_tokens": 360,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1240",
+    "hidden_length": 128,
+    "source_length": 1413,
+    "supervised_tokens": 573,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3277",
+    "hidden_length": 128,
+    "source_length": 1041,
+    "supervised_tokens": 302,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3194",
+    "hidden_length": 128,
+    "source_length": 893,
+    "supervised_tokens": 259,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3028",
+    "hidden_length": 128,
+    "source_length": 2778,
+    "supervised_tokens": 1074,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_321",
+    "hidden_length": 128,
+    "source_length": 1000,
+    "supervised_tokens": 270,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2855",
+    "hidden_length": 128,
+    "source_length": 982,
+    "supervised_tokens": 365,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2967",
+    "hidden_length": 128,
+    "source_length": 1016,
+    "supervised_tokens": 326,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_802",
+    "hidden_length": 128,
+    "source_length": 794,
+    "supervised_tokens": 220,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2504",
+    "hidden_length": 128,
+    "source_length": 1173,
+    "supervised_tokens": 342,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3406",
+    "hidden_length": 128,
+    "source_length": 958,
+    "supervised_tokens": 332,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1139",
+    "hidden_length": 128,
+    "source_length": 1105,
+    "supervised_tokens": 327,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_766",
+    "hidden_length": 128,
+    "source_length": 1041,
+    "supervised_tokens": 308,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2163",
+    "hidden_length": 128,
+    "source_length": 1528,
+    "supervised_tokens": 608,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1774",
+    "hidden_length": 128,
+    "source_length": 712,
+    "supervised_tokens": 165,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1254",
+    "hidden_length": 128,
+    "source_length": 1211,
+    "supervised_tokens": 317,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2990",
+    "hidden_length": 128,
+    "source_length": 887,
+    "supervised_tokens": 284,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3216",
+    "hidden_length": 128,
+    "source_length": 744,
+    "supervised_tokens": 188,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2614",
+    "hidden_length": 128,
+    "source_length": 940,
+    "supervised_tokens": 221,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1023",
+    "hidden_length": 128,
+    "source_length": 1081,
+    "supervised_tokens": 355,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3201",
+    "hidden_length": 128,
+    "source_length": 1323,
+    "supervised_tokens": 466,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1518",
+    "hidden_length": 128,
+    "source_length": 1004,
+    "supervised_tokens": 256,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_249",
+    "hidden_length": 128,
+    "source_length": 1292,
+    "supervised_tokens": 532,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1064",
+    "hidden_length": 128,
+    "source_length": 969,
+    "supervised_tokens": 273,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_145",
+    "hidden_length": 128,
+    "source_length": 996,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1473",
+    "hidden_length": 128,
+    "source_length": 936,
+    "supervised_tokens": 307,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1878",
+    "hidden_length": 128,
+    "source_length": 1101,
+    "supervised_tokens": 307,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1243",
+    "hidden_length": 128,
+    "source_length": 1005,
+    "supervised_tokens": 385,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_296",
+    "hidden_length": 128,
+    "source_length": 1149,
+    "supervised_tokens": 290,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_983",
+    "hidden_length": 128,
+    "source_length": 944,
+    "supervised_tokens": 237,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2659",
+    "hidden_length": 128,
+    "source_length": 1165,
+    "supervised_tokens": 408,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3356",
+    "hidden_length": 128,
+    "source_length": 732,
+    "supervised_tokens": 205,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1467",
+    "hidden_length": 128,
+    "source_length": 1054,
+    "supervised_tokens": 315,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_991",
+    "hidden_length": 128,
+    "source_length": 1090,
+    "supervised_tokens": 354,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3059",
+    "hidden_length": 128,
+    "source_length": 1114,
+    "supervised_tokens": 376,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2334",
+    "hidden_length": 128,
+    "source_length": 1004,
+    "supervised_tokens": 269,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1848",
+    "hidden_length": 128,
+    "source_length": 733,
+    "supervised_tokens": 188,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3004",
+    "hidden_length": 128,
+    "source_length": 926,
+    "supervised_tokens": 220,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2147",
+    "hidden_length": 128,
+    "source_length": 1027,
+    "supervised_tokens": 283,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_666",
+    "hidden_length": 128,
+    "source_length": 1062,
+    "supervised_tokens": 297,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1227",
+    "hidden_length": 128,
+    "source_length": 967,
+    "supervised_tokens": 295,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3545",
+    "hidden_length": 128,
+    "source_length": 1014,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1147",
+    "hidden_length": 128,
+    "source_length": 1055,
+    "supervised_tokens": 302,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2634",
+    "hidden_length": 128,
+    "source_length": 1093,
+    "supervised_tokens": 338,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2526",
+    "hidden_length": 128,
+    "source_length": 1187,
+    "supervised_tokens": 382,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1219",
+    "hidden_length": 128,
+    "source_length": 992,
+    "supervised_tokens": 248,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2740",
+    "hidden_length": 128,
+    "source_length": 1212,
+    "supervised_tokens": 329,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2002",
+    "hidden_length": 128,
+    "source_length": 1169,
+    "supervised_tokens": 385,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2736",
+    "hidden_length": 128,
+    "source_length": 1822,
+    "supervised_tokens": 765,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1868",
+    "hidden_length": 128,
+    "source_length": 1216,
+    "supervised_tokens": 510,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1694",
+    "hidden_length": 128,
+    "source_length": 1985,
+    "supervised_tokens": 747,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1022",
+    "hidden_length": 128,
+    "source_length": 983,
+    "supervised_tokens": 316,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_643",
+    "hidden_length": 128,
+    "source_length": 1577,
+    "supervised_tokens": 627,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2388",
+    "hidden_length": 128,
+    "source_length": 1698,
+    "supervised_tokens": 700,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2309",
+    "hidden_length": 128,
+    "source_length": 652,
+    "supervised_tokens": 135,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_415",
+    "hidden_length": 128,
+    "source_length": 1069,
+    "supervised_tokens": 294,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_208",
+    "hidden_length": 128,
+    "source_length": 1841,
+    "supervised_tokens": 769,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_499",
+    "hidden_length": 128,
+    "source_length": 1068,
+    "supervised_tokens": 327,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_712",
+    "hidden_length": 128,
+    "source_length": 1105,
+    "supervised_tokens": 352,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2937",
+    "hidden_length": 128,
+    "source_length": 785,
+    "supervised_tokens": 165,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_747",
+    "hidden_length": 128,
+    "source_length": 664,
+    "supervised_tokens": 157,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3182",
+    "hidden_length": 128,
+    "source_length": 1141,
+    "supervised_tokens": 416,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1973",
+    "hidden_length": 128,
+    "source_length": 681,
+    "supervised_tokens": 161,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2796",
+    "hidden_length": 128,
+    "source_length": 954,
+    "supervised_tokens": 304,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_284",
+    "hidden_length": 128,
+    "source_length": 2006,
+    "supervised_tokens": 840,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1798",
+    "hidden_length": 128,
+    "source_length": 1025,
+    "supervised_tokens": 215,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1784",
+    "hidden_length": 128,
+    "source_length": 1017,
+    "supervised_tokens": 254,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2794",
+    "hidden_length": 128,
+    "source_length": 1909,
+    "supervised_tokens": 822,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2192",
+    "hidden_length": 128,
+    "source_length": 1361,
+    "supervised_tokens": 426,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2482",
+    "hidden_length": 128,
+    "source_length": 680,
+    "supervised_tokens": 161,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1167",
+    "hidden_length": 128,
+    "source_length": 1179,
+    "supervised_tokens": 448,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2598",
+    "hidden_length": 128,
+    "source_length": 698,
+    "supervised_tokens": 161,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_51",
+    "hidden_length": 128,
+    "source_length": 1098,
+    "supervised_tokens": 267,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3181",
+    "hidden_length": 128,
+    "source_length": 982,
+    "supervised_tokens": 237,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3369",
+    "hidden_length": 128,
+    "source_length": 1085,
+    "supervised_tokens": 410,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_522",
+    "hidden_length": 128,
+    "source_length": 902,
+    "supervised_tokens": 276,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3187",
+    "hidden_length": 128,
+    "source_length": 775,
+    "supervised_tokens": 192,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2517",
+    "hidden_length": 128,
+    "source_length": 1085,
+    "supervised_tokens": 335,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1239",
+    "hidden_length": 128,
+    "source_length": 1661,
+    "supervised_tokens": 652,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2995",
+    "hidden_length": 128,
+    "source_length": 1076,
+    "supervised_tokens": 346,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3510",
+    "hidden_length": 128,
+    "source_length": 1169,
+    "supervised_tokens": 394,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3552",
+    "hidden_length": 128,
+    "source_length": 1049,
+    "supervised_tokens": 292,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1368",
+    "hidden_length": 128,
+    "source_length": 1223,
+    "supervised_tokens": 485,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2033",
+    "hidden_length": 128,
+    "source_length": 1200,
+    "supervised_tokens": 327,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_738",
+    "hidden_length": 128,
+    "source_length": 1891,
+    "supervised_tokens": 778,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2121",
+    "hidden_length": 128,
+    "source_length": 1397,
+    "supervised_tokens": 471,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_13",
+    "hidden_length": 128,
+    "source_length": 1027,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3363",
+    "hidden_length": 128,
+    "source_length": 1097,
+    "supervised_tokens": 331,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1221",
+    "hidden_length": 128,
+    "source_length": 1871,
+    "supervised_tokens": 755,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2341",
+    "hidden_length": 128,
+    "source_length": 1116,
+    "supervised_tokens": 278,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_838",
+    "hidden_length": 128,
+    "source_length": 1769,
+    "supervised_tokens": 634,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2379",
+    "hidden_length": 128,
+    "source_length": 1295,
+    "supervised_tokens": 454,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_485",
+    "hidden_length": 128,
+    "source_length": 1108,
+    "supervised_tokens": 271,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2928",
+    "hidden_length": 128,
+    "source_length": 1271,
+    "supervised_tokens": 405,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1391",
+    "hidden_length": 128,
+    "source_length": 806,
+    "supervised_tokens": 218,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2985",
+    "hidden_length": 128,
+    "source_length": 846,
+    "supervised_tokens": 239,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3359",
+    "hidden_length": 128,
+    "source_length": 1270,
+    "supervised_tokens": 365,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2854",
+    "hidden_length": 128,
+    "source_length": 1196,
+    "supervised_tokens": 281,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3524",
+    "hidden_length": 128,
+    "source_length": 1056,
+    "supervised_tokens": 332,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3395",
+    "hidden_length": 128,
+    "source_length": 674,
+    "supervised_tokens": 144,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1748",
+    "hidden_length": 128,
+    "source_length": 1020,
+    "supervised_tokens": 365,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_755",
+    "hidden_length": 128,
+    "source_length": 1175,
+    "supervised_tokens": 385,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2528",
+    "hidden_length": 128,
+    "source_length": 1179,
+    "supervised_tokens": 415,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2488",
+    "hidden_length": 128,
+    "source_length": 924,
+    "supervised_tokens": 310,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2",
+    "hidden_length": 128,
+    "source_length": 1063,
+    "supervised_tokens": 373,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2810",
+    "hidden_length": 128,
+    "source_length": 2420,
+    "supervised_tokens": 1068,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1515",
+    "hidden_length": 128,
+    "source_length": 892,
+    "supervised_tokens": 289,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2288",
+    "hidden_length": 128,
+    "source_length": 2124,
+    "supervised_tokens": 798,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_85",
+    "hidden_length": 128,
+    "source_length": 1023,
+    "supervised_tokens": 367,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_511",
+    "hidden_length": 128,
+    "source_length": 958,
+    "supervised_tokens": 257,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1698",
+    "hidden_length": 128,
+    "source_length": 1508,
+    "supervised_tokens": 621,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1434",
+    "hidden_length": 128,
+    "source_length": 819,
+    "supervised_tokens": 238,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1112",
+    "hidden_length": 128,
+    "source_length": 1109,
+    "supervised_tokens": 329,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_258",
+    "hidden_length": 128,
+    "source_length": 1164,
+    "supervised_tokens": 408,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1120",
+    "hidden_length": 128,
+    "source_length": 1113,
+    "supervised_tokens": 270,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3427",
+    "hidden_length": 128,
+    "source_length": 1119,
+    "supervised_tokens": 289,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3490",
+    "hidden_length": 128,
+    "source_length": 730,
+    "supervised_tokens": 183,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_388",
+    "hidden_length": 128,
+    "source_length": 1642,
+    "supervised_tokens": 632,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2274",
+    "hidden_length": 128,
+    "source_length": 822,
+    "supervised_tokens": 232,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_310",
+    "hidden_length": 128,
+    "source_length": 925,
+    "supervised_tokens": 290,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2498",
+    "hidden_length": 128,
+    "source_length": 783,
+    "supervised_tokens": 182,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_582",
+    "hidden_length": 128,
+    "source_length": 1077,
+    "supervised_tokens": 418,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_593",
+    "hidden_length": 128,
+    "source_length": 810,
+    "supervised_tokens": 264,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3079",
+    "hidden_length": 128,
+    "source_length": 780,
+    "supervised_tokens": 195,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2226",
+    "hidden_length": 128,
+    "source_length": 991,
+    "supervised_tokens": 315,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2581",
+    "hidden_length": 128,
+    "source_length": 880,
+    "supervised_tokens": 319,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_775",
+    "hidden_length": 128,
+    "source_length": 1033,
+    "supervised_tokens": 273,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1228",
+    "hidden_length": 128,
+    "source_length": 2169,
+    "supervised_tokens": 929,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2476",
+    "hidden_length": 128,
+    "source_length": 1136,
+    "supervised_tokens": 372,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2844",
+    "hidden_length": 128,
+    "source_length": 1390,
+    "supervised_tokens": 459,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1979",
+    "hidden_length": 128,
+    "source_length": 1209,
+    "supervised_tokens": 297,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_987",
+    "hidden_length": 128,
+    "source_length": 1194,
+    "supervised_tokens": 305,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2527",
+    "hidden_length": 128,
+    "source_length": 2117,
+    "supervised_tokens": 927,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3223",
+    "hidden_length": 128,
+    "source_length": 1031,
+    "supervised_tokens": 267,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_937",
+    "hidden_length": 128,
+    "source_length": 684,
+    "supervised_tokens": 161,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1453",
+    "hidden_length": 128,
+    "source_length": 995,
+    "supervised_tokens": 287,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1867",
+    "hidden_length": 128,
+    "source_length": 990,
+    "supervised_tokens": 274,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3137",
+    "hidden_length": 128,
+    "source_length": 950,
+    "supervised_tokens": 284,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3522",
+    "hidden_length": 128,
+    "source_length": 1005,
+    "supervised_tokens": 327,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1745",
+    "hidden_length": 128,
+    "source_length": 1087,
+    "supervised_tokens": 266,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2047",
+    "hidden_length": 128,
+    "source_length": 806,
+    "supervised_tokens": 258,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2426",
+    "hidden_length": 128,
+    "source_length": 861,
+    "supervised_tokens": 261,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2112",
+    "hidden_length": 128,
+    "source_length": 1238,
+    "supervised_tokens": 468,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_553",
+    "hidden_length": 128,
+    "source_length": 1280,
+    "supervised_tokens": 445,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1152",
+    "hidden_length": 128,
+    "source_length": 1020,
+    "supervised_tokens": 292,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1045",
+    "hidden_length": 128,
+    "source_length": 854,
+    "supervised_tokens": 251,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_286",
+    "hidden_length": 128,
+    "source_length": 779,
+    "supervised_tokens": 196,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1582",
+    "hidden_length": 128,
+    "source_length": 666,
+    "supervised_tokens": 182,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_93",
+    "hidden_length": 128,
+    "source_length": 730,
+    "supervised_tokens": 225,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2760",
+    "hidden_length": 128,
+    "source_length": 1212,
+    "supervised_tokens": 377,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2600",
+    "hidden_length": 128,
+    "source_length": 704,
+    "supervised_tokens": 161,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1069",
+    "hidden_length": 128,
+    "source_length": 682,
+    "supervised_tokens": 158,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2761",
+    "hidden_length": 128,
+    "source_length": 742,
+    "supervised_tokens": 180,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3518",
+    "hidden_length": 128,
+    "source_length": 979,
+    "supervised_tokens": 355,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_30",
+    "hidden_length": 128,
+    "source_length": 958,
+    "supervised_tokens": 281,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_319",
+    "hidden_length": 128,
+    "source_length": 989,
+    "supervised_tokens": 312,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2951",
+    "hidden_length": 128,
+    "source_length": 888,
+    "supervised_tokens": 288,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_262",
+    "hidden_length": 128,
+    "source_length": 991,
+    "supervised_tokens": 310,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1063",
+    "hidden_length": 128,
+    "source_length": 1059,
+    "supervised_tokens": 217,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_302",
+    "hidden_length": 128,
+    "source_length": 1000,
+    "supervised_tokens": 247,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_142",
+    "hidden_length": 128,
+    "source_length": 1336,
+    "supervised_tokens": 542,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1548",
+    "hidden_length": 128,
+    "source_length": 732,
+    "supervised_tokens": 155,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3286",
+    "hidden_length": 128,
+    "source_length": 1204,
+    "supervised_tokens": 341,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2410",
+    "hidden_length": 128,
+    "source_length": 1512,
+    "supervised_tokens": 622,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1106",
+    "hidden_length": 128,
+    "source_length": 1052,
+    "supervised_tokens": 302,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1295",
+    "hidden_length": 128,
+    "source_length": 1008,
+    "supervised_tokens": 274,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3125",
+    "hidden_length": 128,
+    "source_length": 702,
+    "supervised_tokens": 146,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2272",
+    "hidden_length": 128,
+    "source_length": 984,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_999",
+    "hidden_length": 128,
+    "source_length": 919,
+    "supervised_tokens": 259,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3311",
+    "hidden_length": 128,
+    "source_length": 967,
+    "supervised_tokens": 256,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_613",
+    "hidden_length": 128,
+    "source_length": 1098,
+    "supervised_tokens": 329,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2675",
+    "hidden_length": 128,
+    "source_length": 1120,
+    "supervised_tokens": 317,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2702",
+    "hidden_length": 128,
+    "source_length": 964,
+    "supervised_tokens": 299,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2214",
+    "hidden_length": 128,
+    "source_length": 1861,
+    "supervised_tokens": 763,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1131",
+    "hidden_length": 128,
+    "source_length": 1827,
+    "supervised_tokens": 682,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2215",
+    "hidden_length": 128,
+    "source_length": 763,
+    "supervised_tokens": 202,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1903",
+    "hidden_length": 128,
+    "source_length": 831,
+    "supervised_tokens": 222,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_890",
+    "hidden_length": 128,
+    "source_length": 1143,
+    "supervised_tokens": 285,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_431",
+    "hidden_length": 128,
+    "source_length": 1245,
+    "supervised_tokens": 473,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_444",
+    "hidden_length": 128,
+    "source_length": 2123,
+    "supervised_tokens": 843,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3076",
+    "hidden_length": 128,
+    "source_length": 680,
+    "supervised_tokens": 144,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2014",
+    "hidden_length": 128,
+    "source_length": 1203,
+    "supervised_tokens": 437,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1659",
+    "hidden_length": 128,
+    "source_length": 984,
+    "supervised_tokens": 302,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1980",
+    "hidden_length": 128,
+    "source_length": 1295,
+    "supervised_tokens": 426,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1920",
+    "hidden_length": 128,
+    "source_length": 783,
+    "supervised_tokens": 185,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2187",
+    "hidden_length": 128,
+    "source_length": 1097,
+    "supervised_tokens": 337,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_239",
+    "hidden_length": 128,
+    "source_length": 676,
+    "supervised_tokens": 148,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3146",
+    "hidden_length": 128,
+    "source_length": 1506,
+    "supervised_tokens": 603,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3050",
+    "hidden_length": 128,
+    "source_length": 1291,
+    "supervised_tokens": 411,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3019",
+    "hidden_length": 128,
+    "source_length": 1446,
+    "supervised_tokens": 456,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_451",
+    "hidden_length": 128,
+    "source_length": 928,
+    "supervised_tokens": 255,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_270",
+    "hidden_length": 128,
+    "source_length": 1104,
+    "supervised_tokens": 302,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1884",
+    "hidden_length": 128,
+    "source_length": 2750,
+    "supervised_tokens": 1164,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1587",
+    "hidden_length": 128,
+    "source_length": 1404,
+    "supervised_tokens": 544,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_497",
+    "hidden_length": 128,
+    "source_length": 1128,
+    "supervised_tokens": 363,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1156",
+    "hidden_length": 128,
+    "source_length": 1009,
+    "supervised_tokens": 367,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_896",
+    "hidden_length": 128,
+    "source_length": 810,
+    "supervised_tokens": 231,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3259",
+    "hidden_length": 128,
+    "source_length": 1186,
+    "supervised_tokens": 390,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3493",
+    "hidden_length": 128,
+    "source_length": 974,
+    "supervised_tokens": 305,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2096",
+    "hidden_length": 128,
+    "source_length": 1061,
+    "supervised_tokens": 312,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_654",
+    "hidden_length": 128,
+    "source_length": 1105,
+    "supervised_tokens": 373,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3534",
+    "hidden_length": 128,
+    "source_length": 1095,
+    "supervised_tokens": 291,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_858",
+    "hidden_length": 128,
+    "source_length": 750,
+    "supervised_tokens": 155,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3272",
+    "hidden_length": 128,
+    "source_length": 714,
+    "supervised_tokens": 157,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2165",
+    "hidden_length": 128,
+    "source_length": 2528,
+    "supervised_tokens": 1112,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1161",
+    "hidden_length": 128,
+    "source_length": 992,
+    "supervised_tokens": 261,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_338",
+    "hidden_length": 128,
+    "source_length": 1048,
+    "supervised_tokens": 299,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2071",
+    "hidden_length": 128,
+    "source_length": 1013,
+    "supervised_tokens": 264,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2585",
+    "hidden_length": 128,
+    "source_length": 903,
+    "supervised_tokens": 285,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_448",
+    "hidden_length": 128,
+    "source_length": 704,
+    "supervised_tokens": 192,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_224",
+    "hidden_length": 128,
+    "source_length": 2934,
+    "supervised_tokens": 1337,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3045",
+    "hidden_length": 128,
+    "source_length": 878,
+    "supervised_tokens": 258,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2534",
+    "hidden_length": 128,
+    "source_length": 912,
+    "supervised_tokens": 262,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_64",
+    "hidden_length": 128,
+    "source_length": 818,
+    "supervised_tokens": 232,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_427",
+    "hidden_length": 128,
+    "source_length": 1045,
+    "supervised_tokens": 294,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1100",
+    "hidden_length": 128,
+    "source_length": 718,
+    "supervised_tokens": 166,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_781",
+    "hidden_length": 128,
+    "source_length": 728,
+    "supervised_tokens": 167,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1900",
+    "hidden_length": 128,
+    "source_length": 768,
+    "supervised_tokens": 225,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2273",
+    "hidden_length": 128,
+    "source_length": 1477,
+    "supervised_tokens": 522,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2254",
+    "hidden_length": 128,
+    "source_length": 767,
+    "supervised_tokens": 207,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_997",
+    "hidden_length": 128,
+    "source_length": 1042,
+    "supervised_tokens": 284,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1875",
+    "hidden_length": 128,
+    "source_length": 1055,
+    "supervised_tokens": 306,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_261",
+    "hidden_length": 128,
+    "source_length": 1555,
+    "supervised_tokens": 640,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_773",
+    "hidden_length": 128,
+    "source_length": 1077,
+    "supervised_tokens": 386,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1772",
+    "hidden_length": 128,
+    "source_length": 885,
+    "supervised_tokens": 278,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_8",
+    "hidden_length": 128,
+    "source_length": 950,
+    "supervised_tokens": 292,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1825",
+    "hidden_length": 128,
+    "source_length": 1095,
+    "supervised_tokens": 317,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1230",
+    "hidden_length": 128,
+    "source_length": 1100,
+    "supervised_tokens": 350,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2127",
+    "hidden_length": 128,
+    "source_length": 876,
+    "supervised_tokens": 254,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1330",
+    "hidden_length": 128,
+    "source_length": 691,
+    "supervised_tokens": 155,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1977",
+    "hidden_length": 128,
+    "source_length": 825,
+    "supervised_tokens": 255,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2609",
+    "hidden_length": 128,
+    "source_length": 845,
+    "supervised_tokens": 254,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3089",
+    "hidden_length": 128,
+    "source_length": 1295,
+    "supervised_tokens": 541,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2279",
+    "hidden_length": 128,
+    "source_length": 1180,
+    "supervised_tokens": 391,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_722",
+    "hidden_length": 128,
+    "source_length": 1186,
+    "supervised_tokens": 441,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_888",
+    "hidden_length": 128,
+    "source_length": 959,
+    "supervised_tokens": 274,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1383",
+    "hidden_length": 128,
+    "source_length": 1566,
+    "supervised_tokens": 596,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1015",
+    "hidden_length": 128,
+    "source_length": 1078,
+    "supervised_tokens": 304,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_260",
+    "hidden_length": 128,
+    "source_length": 953,
+    "supervised_tokens": 309,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2717",
+    "hidden_length": 128,
+    "source_length": 721,
+    "supervised_tokens": 158,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2540",
+    "hidden_length": 128,
+    "source_length": 1040,
+    "supervised_tokens": 279,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_271",
+    "hidden_length": 128,
+    "source_length": 1751,
+    "supervised_tokens": 692,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1462",
+    "hidden_length": 128,
+    "source_length": 1165,
+    "supervised_tokens": 413,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_255",
+    "hidden_length": 128,
+    "source_length": 710,
+    "supervised_tokens": 181,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_222",
+    "hidden_length": 128,
+    "source_length": 696,
+    "supervised_tokens": 162,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2738",
+    "hidden_length": 128,
+    "source_length": 1017,
+    "supervised_tokens": 290,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2232",
+    "hidden_length": 128,
+    "source_length": 868,
+    "supervised_tokens": 154,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2353",
+    "hidden_length": 128,
+    "source_length": 946,
+    "supervised_tokens": 307,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2491",
+    "hidden_length": 128,
+    "source_length": 1143,
+    "supervised_tokens": 315,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_734",
+    "hidden_length": 128,
+    "source_length": 1087,
+    "supervised_tokens": 343,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_252",
+    "hidden_length": 128,
+    "source_length": 1061,
+    "supervised_tokens": 262,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2380",
+    "hidden_length": 128,
+    "source_length": 754,
+    "supervised_tokens": 174,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_362",
+    "hidden_length": 128,
+    "source_length": 1174,
+    "supervised_tokens": 313,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_868",
+    "hidden_length": 128,
+    "source_length": 831,
+    "supervised_tokens": 232,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_307",
+    "hidden_length": 128,
+    "source_length": 923,
+    "supervised_tokens": 235,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2790",
+    "hidden_length": 128,
+    "source_length": 1322,
+    "supervised_tokens": 409,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_304",
+    "hidden_length": 128,
+    "source_length": 688,
+    "supervised_tokens": 156,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3155",
+    "hidden_length": 128,
+    "source_length": 1026,
+    "supervised_tokens": 319,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1092",
+    "hidden_length": 128,
+    "source_length": 730,
+    "supervised_tokens": 192,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1888",
+    "hidden_length": 128,
+    "source_length": 1056,
+    "supervised_tokens": 340,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_548",
+    "hidden_length": 128,
+    "source_length": 975,
+    "supervised_tokens": 316,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2670",
+    "hidden_length": 128,
+    "source_length": 2471,
+    "supervised_tokens": 1065,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1145",
+    "hidden_length": 128,
+    "source_length": 708,
+    "supervised_tokens": 161,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2716",
+    "hidden_length": 128,
+    "source_length": 801,
+    "supervised_tokens": 233,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2788",
+    "hidden_length": 128,
+    "source_length": 1813,
+    "supervised_tokens": 718,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_177",
+    "hidden_length": 128,
+    "source_length": 899,
+    "supervised_tokens": 270,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2903",
+    "hidden_length": 128,
+    "source_length": 1277,
+    "supervised_tokens": 459,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_370",
+    "hidden_length": 128,
+    "source_length": 1088,
+    "supervised_tokens": 291,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1959",
+    "hidden_length": 128,
+    "source_length": 1204,
+    "supervised_tokens": 455,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3069",
+    "hidden_length": 128,
+    "source_length": 794,
+    "supervised_tokens": 241,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3449",
+    "hidden_length": 128,
+    "source_length": 752,
+    "supervised_tokens": 182,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2650",
+    "hidden_length": 128,
+    "source_length": 790,
+    "supervised_tokens": 226,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2451",
+    "hidden_length": 128,
+    "source_length": 970,
+    "supervised_tokens": 319,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1476",
+    "hidden_length": 128,
+    "source_length": 1048,
+    "supervised_tokens": 326,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1211",
+    "hidden_length": 128,
+    "source_length": 1542,
+    "supervised_tokens": 583,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_950",
+    "hidden_length": 128,
+    "source_length": 2011,
+    "supervised_tokens": 802,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3128",
+    "hidden_length": 128,
+    "source_length": 2141,
+    "supervised_tokens": 830,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1464",
+    "hidden_length": 128,
+    "source_length": 2665,
+    "supervised_tokens": 1204,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1109",
+    "hidden_length": 128,
+    "source_length": 1104,
+    "supervised_tokens": 317,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1232",
+    "hidden_length": 128,
+    "source_length": 824,
+    "supervised_tokens": 249,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1849",
+    "hidden_length": 128,
+    "source_length": 1181,
+    "supervised_tokens": 421,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_606",
+    "hidden_length": 128,
+    "source_length": 854,
+    "supervised_tokens": 265,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3306",
+    "hidden_length": 128,
+    "source_length": 707,
+    "supervised_tokens": 201,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3014",
+    "hidden_length": 128,
+    "source_length": 1074,
+    "supervised_tokens": 373,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1397",
+    "hidden_length": 128,
+    "source_length": 700,
+    "supervised_tokens": 159,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2140",
+    "hidden_length": 128,
+    "source_length": 1158,
+    "supervised_tokens": 381,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3150",
+    "hidden_length": 128,
+    "source_length": 2590,
+    "supervised_tokens": 1135,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_327",
+    "hidden_length": 128,
+    "source_length": 1768,
+    "supervised_tokens": 712,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_41",
+    "hidden_length": 128,
+    "source_length": 741,
+    "supervised_tokens": 209,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2145",
+    "hidden_length": 128,
+    "source_length": 1158,
+    "supervised_tokens": 444,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2911",
+    "hidden_length": 128,
+    "source_length": 938,
+    "supervised_tokens": 298,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2641",
+    "hidden_length": 128,
+    "source_length": 1482,
+    "supervised_tokens": 607,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_457",
+    "hidden_length": 128,
+    "source_length": 987,
+    "supervised_tokens": 257,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_330",
+    "hidden_length": 128,
+    "source_length": 859,
+    "supervised_tokens": 268,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2520",
+    "hidden_length": 128,
+    "source_length": 966,
+    "supervised_tokens": 272,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_995",
+    "hidden_length": 128,
+    "source_length": 706,
+    "supervised_tokens": 122,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2369",
+    "hidden_length": 128,
+    "source_length": 1102,
+    "supervised_tokens": 318,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3204",
+    "hidden_length": 128,
+    "source_length": 1079,
+    "supervised_tokens": 282,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_614",
+    "hidden_length": 128,
+    "source_length": 1060,
+    "supervised_tokens": 349,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1633",
+    "hidden_length": 128,
+    "source_length": 1693,
+    "supervised_tokens": 680,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_308",
+    "hidden_length": 128,
+    "source_length": 1125,
+    "supervised_tokens": 347,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1136",
+    "hidden_length": 128,
+    "source_length": 1083,
+    "supervised_tokens": 285,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1729",
+    "hidden_length": 128,
+    "source_length": 1336,
+    "supervised_tokens": 430,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1329",
+    "hidden_length": 128,
+    "source_length": 920,
+    "supervised_tokens": 246,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_736",
+    "hidden_length": 128,
+    "source_length": 1134,
+    "supervised_tokens": 313,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3303",
+    "hidden_length": 128,
+    "source_length": 1603,
+    "supervised_tokens": 579,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2547",
+    "hidden_length": 128,
+    "source_length": 1495,
+    "supervised_tokens": 542,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1410",
+    "hidden_length": 128,
+    "source_length": 846,
+    "supervised_tokens": 240,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2867",
+    "hidden_length": 128,
+    "source_length": 1238,
+    "supervised_tokens": 434,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3052",
+    "hidden_length": 128,
+    "source_length": 656,
+    "supervised_tokens": 139,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2481",
+    "hidden_length": 128,
+    "source_length": 749,
+    "supervised_tokens": 233,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_34",
+    "hidden_length": 128,
+    "source_length": 1215,
+    "supervised_tokens": 417,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2604",
+    "hidden_length": 128,
+    "source_length": 1897,
+    "supervised_tokens": 743,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1395",
+    "hidden_length": 128,
+    "source_length": 1262,
+    "supervised_tokens": 385,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3095",
+    "hidden_length": 128,
+    "source_length": 803,
+    "supervised_tokens": 218,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_473",
+    "hidden_length": 128,
+    "source_length": 958,
+    "supervised_tokens": 320,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_625",
+    "hidden_length": 128,
+    "source_length": 769,
+    "supervised_tokens": 199,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3497",
+    "hidden_length": 128,
+    "source_length": 1041,
+    "supervised_tokens": 313,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_526",
+    "hidden_length": 128,
+    "source_length": 1077,
+    "supervised_tokens": 369,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_488",
+    "hidden_length": 128,
+    "source_length": 1177,
+    "supervised_tokens": 295,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3382",
+    "hidden_length": 128,
+    "source_length": 1312,
+    "supervised_tokens": 548,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3507",
+    "hidden_length": 128,
+    "source_length": 1189,
+    "supervised_tokens": 421,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1264",
+    "hidden_length": 128,
+    "source_length": 985,
+    "supervised_tokens": 270,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1311",
+    "hidden_length": 128,
+    "source_length": 874,
+    "supervised_tokens": 181,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2836",
+    "hidden_length": 128,
+    "source_length": 1044,
+    "supervised_tokens": 323,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_980",
+    "hidden_length": 128,
+    "source_length": 672,
+    "supervised_tokens": 172,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1605",
+    "hidden_length": 128,
+    "source_length": 2173,
+    "supervised_tokens": 947,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_947",
+    "hidden_length": 128,
+    "source_length": 1978,
+    "supervised_tokens": 708,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2964",
+    "hidden_length": 128,
+    "source_length": 1304,
+    "supervised_tokens": 392,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1224",
+    "hidden_length": 128,
+    "source_length": 1892,
+    "supervised_tokens": 761,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2367",
+    "hidden_length": 128,
+    "source_length": 1271,
+    "supervised_tokens": 475,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3340",
+    "hidden_length": 128,
+    "source_length": 1100,
+    "supervised_tokens": 348,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1166",
+    "hidden_length": 128,
+    "source_length": 715,
+    "supervised_tokens": 177,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_225",
+    "hidden_length": 128,
+    "source_length": 1053,
+    "supervised_tokens": 232,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_422",
+    "hidden_length": 128,
+    "source_length": 711,
+    "supervised_tokens": 181,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2965",
+    "hidden_length": 128,
+    "source_length": 1037,
+    "supervised_tokens": 270,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3251",
+    "hidden_length": 128,
+    "source_length": 1095,
+    "supervised_tokens": 328,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1287",
+    "hidden_length": 128,
+    "source_length": 1023,
+    "supervised_tokens": 309,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_196",
+    "hidden_length": 128,
+    "source_length": 852,
+    "supervised_tokens": 252,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_14",
+    "hidden_length": 128,
+    "source_length": 741,
+    "supervised_tokens": 204,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1561",
+    "hidden_length": 128,
+    "source_length": 1335,
+    "supervised_tokens": 517,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_605",
+    "hidden_length": 128,
+    "source_length": 1001,
+    "supervised_tokens": 285,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2976",
+    "hidden_length": 128,
+    "source_length": 846,
+    "supervised_tokens": 245,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1215",
+    "hidden_length": 128,
+    "source_length": 1081,
+    "supervised_tokens": 225,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3348",
+    "hidden_length": 128,
+    "source_length": 1216,
+    "supervised_tokens": 411,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2065",
+    "hidden_length": 128,
+    "source_length": 714,
+    "supervised_tokens": 184,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2591",
+    "hidden_length": 128,
+    "source_length": 974,
+    "supervised_tokens": 220,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1999",
+    "hidden_length": 128,
+    "source_length": 1082,
+    "supervised_tokens": 247,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2632",
+    "hidden_length": 128,
+    "source_length": 914,
+    "supervised_tokens": 230,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_42",
+    "hidden_length": 128,
+    "source_length": 904,
+    "supervised_tokens": 254,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3338",
+    "hidden_length": 128,
+    "source_length": 689,
+    "supervised_tokens": 149,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3227",
+    "hidden_length": 128,
+    "source_length": 1280,
+    "supervised_tokens": 326,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_695",
+    "hidden_length": 128,
+    "source_length": 902,
+    "supervised_tokens": 229,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2560",
+    "hidden_length": 128,
+    "source_length": 781,
+    "supervised_tokens": 222,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_161",
+    "hidden_length": 128,
+    "source_length": 952,
+    "supervised_tokens": 289,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1728",
+    "hidden_length": 128,
+    "source_length": 1401,
+    "supervised_tokens": 471,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2731",
+    "hidden_length": 128,
+    "source_length": 1057,
+    "supervised_tokens": 298,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2595",
+    "hidden_length": 128,
+    "source_length": 1095,
+    "supervised_tokens": 345,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_691",
+    "hidden_length": 128,
+    "source_length": 623,
+    "supervised_tokens": 143,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2008",
+    "hidden_length": 128,
+    "source_length": 885,
+    "supervised_tokens": 279,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_590",
+    "hidden_length": 128,
+    "source_length": 1523,
+    "supervised_tokens": 579,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_186",
+    "hidden_length": 128,
+    "source_length": 1106,
+    "supervised_tokens": 378,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1437",
+    "hidden_length": 128,
+    "source_length": 914,
+    "supervised_tokens": 290,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1706",
+    "hidden_length": 128,
+    "source_length": 1104,
+    "supervised_tokens": 352,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_178",
+    "hidden_length": 128,
+    "source_length": 1061,
+    "supervised_tokens": 288,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1675",
+    "hidden_length": 128,
+    "source_length": 987,
+    "supervised_tokens": 280,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_978",
+    "hidden_length": 128,
+    "source_length": 1300,
+    "supervised_tokens": 486,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1160",
+    "hidden_length": 128,
+    "source_length": 797,
+    "supervised_tokens": 234,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_470",
+    "hidden_length": 128,
+    "source_length": 1107,
+    "supervised_tokens": 301,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1655",
+    "hidden_length": 128,
+    "source_length": 1152,
+    "supervised_tokens": 323,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2628",
+    "hidden_length": 128,
+    "source_length": 729,
+    "supervised_tokens": 185,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3215",
+    "hidden_length": 128,
+    "source_length": 715,
+    "supervised_tokens": 172,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2909",
+    "hidden_length": 128,
+    "source_length": 1049,
+    "supervised_tokens": 293,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_721",
+    "hidden_length": 128,
+    "source_length": 961,
+    "supervised_tokens": 301,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1101",
+    "hidden_length": 128,
+    "source_length": 776,
+    "supervised_tokens": 205,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_761",
+    "hidden_length": 128,
+    "source_length": 1036,
+    "supervised_tokens": 238,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_831",
+    "hidden_length": 128,
+    "source_length": 1111,
+    "supervised_tokens": 358,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1925",
+    "hidden_length": 128,
+    "source_length": 869,
+    "supervised_tokens": 222,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_110",
+    "hidden_length": 128,
+    "source_length": 907,
+    "supervised_tokens": 190,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_841",
+    "hidden_length": 128,
+    "source_length": 1286,
+    "supervised_tokens": 323,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1555",
+    "hidden_length": 128,
+    "source_length": 868,
+    "supervised_tokens": 265,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1923",
+    "hidden_length": 124,
+    "source_length": 1130,
+    "supervised_tokens": 316,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1154",
+    "hidden_length": 128,
+    "source_length": 1585,
+    "supervised_tokens": 579,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3373",
+    "hidden_length": 128,
+    "source_length": 1025,
+    "supervised_tokens": 319,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_743",
+    "hidden_length": 128,
+    "source_length": 1287,
+    "supervised_tokens": 444,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_492",
+    "hidden_length": 128,
+    "source_length": 1035,
+    "supervised_tokens": 274,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1787",
+    "hidden_length": 128,
+    "source_length": 1074,
+    "supervised_tokens": 288,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_173",
+    "hidden_length": 128,
+    "source_length": 994,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2204",
+    "hidden_length": 128,
+    "source_length": 1335,
+    "supervised_tokens": 483,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1036",
+    "hidden_length": 128,
+    "source_length": 2150,
+    "supervised_tokens": 842,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_931",
+    "hidden_length": 128,
+    "source_length": 1067,
+    "supervised_tokens": 321,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2154",
+    "hidden_length": 128,
+    "source_length": 744,
+    "supervised_tokens": 185,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1636",
+    "hidden_length": 128,
+    "source_length": 1069,
+    "supervised_tokens": 269,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1424",
+    "hidden_length": 128,
+    "source_length": 979,
+    "supervised_tokens": 254,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1057",
+    "hidden_length": 128,
+    "source_length": 810,
+    "supervised_tokens": 237,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1038",
+    "hidden_length": 128,
+    "source_length": 763,
+    "supervised_tokens": 206,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_105",
+    "hidden_length": 128,
+    "source_length": 2492,
+    "supervised_tokens": 1042,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_904",
+    "hidden_length": 128,
+    "source_length": 1557,
+    "supervised_tokens": 554,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1863",
+    "hidden_length": 128,
+    "source_length": 703,
+    "supervised_tokens": 165,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1537",
+    "hidden_length": 128,
+    "source_length": 1124,
+    "supervised_tokens": 278,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1296",
+    "hidden_length": 128,
+    "source_length": 1437,
+    "supervised_tokens": 491,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3481",
+    "hidden_length": 128,
+    "source_length": 1095,
+    "supervised_tokens": 316,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1298",
+    "hidden_length": 128,
+    "source_length": 1285,
+    "supervised_tokens": 475,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1644",
+    "hidden_length": 128,
+    "source_length": 968,
+    "supervised_tokens": 251,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2997",
+    "hidden_length": 128,
+    "source_length": 1011,
+    "supervised_tokens": 280,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2387",
+    "hidden_length": 128,
+    "source_length": 2921,
+    "supervised_tokens": 1266,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1870",
+    "hidden_length": 128,
+    "source_length": 826,
+    "supervised_tokens": 262,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3236",
+    "hidden_length": 128,
+    "source_length": 1275,
+    "supervised_tokens": 472,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1551",
+    "hidden_length": 128,
+    "source_length": 694,
+    "supervised_tokens": 178,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_126",
+    "hidden_length": 128,
+    "source_length": 936,
+    "supervised_tokens": 326,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3094",
+    "hidden_length": 128,
+    "source_length": 985,
+    "supervised_tokens": 314,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1212",
+    "hidden_length": 128,
+    "source_length": 1186,
+    "supervised_tokens": 422,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3360",
+    "hidden_length": 128,
+    "source_length": 981,
+    "supervised_tokens": 240,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2723",
+    "hidden_length": 128,
+    "source_length": 1066,
+    "supervised_tokens": 311,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3143",
+    "hidden_length": 128,
+    "source_length": 993,
+    "supervised_tokens": 275,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_170",
+    "hidden_length": 128,
+    "source_length": 746,
+    "supervised_tokens": 191,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_494",
+    "hidden_length": 128,
+    "source_length": 793,
+    "supervised_tokens": 238,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2797",
+    "hidden_length": 128,
+    "source_length": 981,
+    "supervised_tokens": 282,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2032",
+    "hidden_length": 128,
+    "source_length": 966,
+    "supervised_tokens": 302,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1618",
+    "hidden_length": 128,
+    "source_length": 1158,
+    "supervised_tokens": 360,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3376",
+    "hidden_length": 128,
+    "source_length": 859,
+    "supervised_tokens": 247,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2040",
+    "hidden_length": 128,
+    "source_length": 1463,
+    "supervised_tokens": 479,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2843",
+    "hidden_length": 128,
+    "source_length": 1063,
+    "supervised_tokens": 278,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2397",
+    "hidden_length": 128,
+    "source_length": 2274,
+    "supervised_tokens": 984,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_527",
+    "hidden_length": 128,
+    "source_length": 1783,
+    "supervised_tokens": 625,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1799",
+    "hidden_length": 128,
+    "source_length": 937,
+    "supervised_tokens": 209,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2703",
+    "hidden_length": 128,
+    "source_length": 774,
+    "supervised_tokens": 221,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_889",
+    "hidden_length": 128,
+    "source_length": 767,
+    "supervised_tokens": 196,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1182",
+    "hidden_length": 128,
+    "source_length": 1570,
+    "supervised_tokens": 533,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_197",
+    "hidden_length": 128,
+    "source_length": 1096,
+    "supervised_tokens": 289,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2039",
+    "hidden_length": 128,
+    "source_length": 771,
+    "supervised_tokens": 253,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_6",
+    "hidden_length": 128,
+    "source_length": 1247,
+    "supervised_tokens": 362,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2436",
+    "hidden_length": 128,
+    "source_length": 1396,
+    "supervised_tokens": 443,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2524",
+    "hidden_length": 128,
+    "source_length": 1120,
+    "supervised_tokens": 416,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_920",
+    "hidden_length": 128,
+    "source_length": 1679,
+    "supervised_tokens": 692,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1704",
+    "hidden_length": 128,
+    "source_length": 1061,
+    "supervised_tokens": 258,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2016",
+    "hidden_length": 128,
+    "source_length": 748,
+    "supervised_tokens": 157,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_315",
+    "hidden_length": 128,
+    "source_length": 1137,
+    "supervised_tokens": 312,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1546",
+    "hidden_length": 128,
+    "source_length": 1138,
+    "supervised_tokens": 417,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2919",
+    "hidden_length": 128,
+    "source_length": 776,
+    "supervised_tokens": 242,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1463",
+    "hidden_length": 128,
+    "source_length": 948,
+    "supervised_tokens": 297,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_576",
+    "hidden_length": 128,
+    "source_length": 738,
+    "supervised_tokens": 213,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1400",
+    "hidden_length": 128,
+    "source_length": 940,
+    "supervised_tokens": 246,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2376",
+    "hidden_length": 128,
+    "source_length": 1329,
+    "supervised_tokens": 520,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1441",
+    "hidden_length": 128,
+    "source_length": 2045,
+    "supervised_tokens": 804,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1909",
+    "hidden_length": 128,
+    "source_length": 1260,
+    "supervised_tokens": 453,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1526",
+    "hidden_length": 128,
+    "source_length": 1182,
+    "supervised_tokens": 359,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1883",
+    "hidden_length": 128,
+    "source_length": 781,
+    "supervised_tokens": 221,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1379",
+    "hidden_length": 128,
+    "source_length": 1093,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2602",
+    "hidden_length": 128,
+    "source_length": 1080,
+    "supervised_tokens": 367,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_589",
+    "hidden_length": 128,
+    "source_length": 1281,
+    "supervised_tokens": 403,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_897",
+    "hidden_length": 128,
+    "source_length": 994,
+    "supervised_tokens": 243,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1965",
+    "hidden_length": 128,
+    "source_length": 1302,
+    "supervised_tokens": 415,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3208",
+    "hidden_length": 128,
+    "source_length": 1327,
+    "supervised_tokens": 391,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_816",
+    "hidden_length": 128,
+    "source_length": 1298,
+    "supervised_tokens": 336,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2885",
+    "hidden_length": 128,
+    "source_length": 922,
+    "supervised_tokens": 313,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2668",
+    "hidden_length": 128,
+    "source_length": 918,
+    "supervised_tokens": 219,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1403",
+    "hidden_length": 128,
+    "source_length": 730,
+    "supervised_tokens": 195,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1899",
+    "hidden_length": 128,
+    "source_length": 1058,
+    "supervised_tokens": 300,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2572",
+    "hidden_length": 128,
+    "source_length": 1652,
+    "supervised_tokens": 658,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1",
+    "hidden_length": 128,
+    "source_length": 1117,
+    "supervised_tokens": 339,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1417",
+    "hidden_length": 128,
+    "source_length": 997,
+    "supervised_tokens": 340,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1338",
+    "hidden_length": 128,
+    "source_length": 1348,
+    "supervised_tokens": 535,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3042",
+    "hidden_length": 128,
+    "source_length": 757,
+    "supervised_tokens": 193,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3049",
+    "hidden_length": 128,
+    "source_length": 704,
+    "supervised_tokens": 180,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2720",
+    "hidden_length": 128,
+    "source_length": 1317,
+    "supervised_tokens": 388,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3314",
+    "hidden_length": 128,
+    "source_length": 873,
+    "supervised_tokens": 265,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1504",
+    "hidden_length": 128,
+    "source_length": 905,
+    "supervised_tokens": 260,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2176",
+    "hidden_length": 128,
+    "source_length": 684,
+    "supervised_tokens": 145,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3066",
+    "hidden_length": 128,
+    "source_length": 979,
+    "supervised_tokens": 274,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2067",
+    "hidden_length": 128,
+    "source_length": 1204,
+    "supervised_tokens": 412,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3212",
+    "hidden_length": 128,
+    "source_length": 1209,
+    "supervised_tokens": 392,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2396",
+    "hidden_length": 128,
+    "source_length": 889,
+    "supervised_tokens": 262,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2217",
+    "hidden_length": 128,
+    "source_length": 966,
+    "supervised_tokens": 304,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_797",
+    "hidden_length": 128,
+    "source_length": 1285,
+    "supervised_tokens": 497,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_384",
+    "hidden_length": 128,
+    "source_length": 829,
+    "supervised_tokens": 167,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1322",
+    "hidden_length": 128,
+    "source_length": 1136,
+    "supervised_tokens": 234,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2417",
+    "hidden_length": 128,
+    "source_length": 970,
+    "supervised_tokens": 230,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3160",
+    "hidden_length": 128,
+    "source_length": 1059,
+    "supervised_tokens": 295,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1569",
+    "hidden_length": 128,
+    "source_length": 1057,
+    "supervised_tokens": 247,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3218",
+    "hidden_length": 128,
+    "source_length": 1130,
+    "supervised_tokens": 412,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1091",
+    "hidden_length": 128,
+    "source_length": 971,
+    "supervised_tokens": 273,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_1447",
+    "hidden_length": 128,
+    "source_length": 1882,
+    "supervised_tokens": 813,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3296",
+    "hidden_length": 128,
+    "source_length": 633,
+    "supervised_tokens": 156,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_929",
+    "hidden_length": 128,
+    "source_length": 891,
+    "supervised_tokens": 258,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_688",
+    "hidden_length": 128,
+    "source_length": 1056,
+    "supervised_tokens": 362,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_109",
+    "hidden_length": 128,
+    "source_length": 928,
+    "supervised_tokens": 289,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_205",
+    "hidden_length": 128,
+    "source_length": 873,
+    "supervised_tokens": 267,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3447",
+    "hidden_length": 128,
+    "source_length": 814,
+    "supervised_tokens": 234,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_3321",
+    "hidden_length": 128,
+    "source_length": 923,
+    "supervised_tokens": 292,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_2865",
+    "hidden_length": 128,
+    "source_length": 1007,
+    "supervised_tokens": 253,
+    "truncated": false
+  },
+  {
+    "id": "alfworld_328",
+    "hidden_length": 128,
+    "source_length": 980,
+    "supervised_tokens": 318,
+    "truncated": false
+  }
+]

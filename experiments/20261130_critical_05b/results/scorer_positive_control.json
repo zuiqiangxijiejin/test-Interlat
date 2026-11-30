@@ -1,0 +1,209 @@
+[
+  {
+    "task": "/root/autodl-tmp/interlat-run/alfworld_data/json_2.1.1/valid_seen/pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329/game.tw-pddl",
+    "success": true,
+    "steps": 17,
+    "trace": [
+      {
+        "action": "look",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You are in the middle of a room. Looking quickly around you, you see nothing."
+      },
+      {
+        "action": "go to tvstand 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at tvstand 1. On the tvstand 1, you see a laptop 1, a plate 2, and a television 1."
+      },
+      {
+        "action": "go to sofa 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sofa 1. On the sofa 1, you see a box 1, a laptop 2, a pillow 1, a remotecontrol 3, and a remotecontrol 2."
+      },
+      {
+        "action": "go to sidetable 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sidetable 1. On the sidetable 1, you see a pen 1, a pencil 1, a plate 3, and a statue 1."
+      },
+      {
+        "action": "go to sidetable 2",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sidetable 2. On the sidetable 2, you see a curtains 1, a watch 3, and a watch 2."
+      },
+      {
+        "action": "go to garbagecan 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at garbagecan 1. On the garbagecan 1, you see nothing."
+      },
+      {
+        "action": "go to drawer 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at drawer 1. The drawer 1 is closed."
+      },
+      {
+        "action": "open drawer 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You open the drawer 1. The drawer 1 is open. In it, you see nothing."
+      },
+      {
+        "action": "close drawer 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You close the drawer 1."
+      },
+      {
+        "action": "go to drawer 2",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at drawer 2. The drawer 2 is closed."
+      },
+      {
+        "action": "open drawer 2",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You open the drawer 2. The drawer 2 is open. In it, you see nothing."
+      },
+      {
+        "action": "close drawer 2",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You close the drawer 2."
+      },
+      {
+        "action": "go to diningtable 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at diningtable 1. On the diningtable 1, you see a houseplant 1."
+      },
+      {
+        "action": "go to diningtable 2",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at diningtable 2. On the diningtable 2, you see a bowl 1, a creditcard 1, a keychain 1, a newspaper 1, a plate 1, a statue 3, a tissuebox 1, and a vase 1."
+      },
+      {
+        "action": "take bowl 1 from diningtable 2",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You pick up the bowl 1 from the diningtable 2."
+      },
+      {
+        "action": "go to coffeetable 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at coffeetable 1. On the coffeetable 1, you see a book 2, a book 1, a statue 2, and a watch 1."
+      },
+      {
+        "action": "move bowl 1 to coffeetable 1",
+        "reward": 1.0,
+        "won": true,
+        "observation": "You move the bowl 1 to the coffeetable 1."
+      }
+    ]
+  },
+  {
+    "task": "/root/autodl-tmp/interlat-run/alfworld_data/json_2.1.1/valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl",
+    "success": true,
+    "steps": 8,
+    "trace": [
+      {
+        "action": "look",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You are in the middle of a room. Looking quickly around you, you see nothing."
+      },
+      {
+        "action": "go to sofa 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1."
+      },
+      {
+        "action": "go to sidetable 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sidetable 1. On the sidetable 1, you see a houseplant 1, a pen 2, a pen 1, a pencil 1, and a remotecontrol 2."
+      },
+      {
+        "action": "go to sidetable 2",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sidetable 2. On the sidetable 2, you see a laptop 1, a pencil 3, and a statue 3."
+      },
+      {
+        "action": "go to sidetable 3",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sidetable 3. On the sidetable 3, you see a book 1, a pen 3, a tissuebox 3, and a tissuebox 2."
+      },
+      {
+        "action": "take book 1 from sidetable 3",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You pick up the book 1 from the sidetable 3."
+      },
+      {
+        "action": "go to sofa 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1."
+      },
+      {
+        "action": "move book 1 to sofa 1",
+        "reward": 1.0,
+        "won": true,
+        "observation": "You move the book 1 to the sofa 1."
+      }
+    ]
+  },
+  {
+    "task": "/root/autodl-tmp/interlat-run/alfworld_data/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+    "success": true,
+    "steps": 6,
+    "trace": [
+      {
+        "action": "look",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You are in the middle of a room. Looking quickly around you, you see nothing."
+      },
+      {
+        "action": "go to toilet 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at toilet 1. On the toilet 1, you see a spraybottle 2, and a spraybottle 1."
+      },
+      {
+        "action": "go to countertop 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 4, a candle 3, a mirror 1, a soapbottle 2, a soapbottle 1, and a toiletpaper 3."
+      },
+      {
+        "action": "take candle 3 from countertop 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You pick up the candle 3 from the countertop 1."
+      },
+      {
+        "action": "go to toilet 1",
+        "reward": 0.0,
+        "won": false,
+        "observation": "You arrive at toilet 1. On the toilet 1, you see a spraybottle 2, and a spraybottle 1."
+      },
+      {
+        "action": "move candle 3 to toilet 1",
+        "reward": 1.0,
+        "won": true,
+        "observation": "You move the candle 3 to the toilet 1."
+      }
+    ]
+  }
+]

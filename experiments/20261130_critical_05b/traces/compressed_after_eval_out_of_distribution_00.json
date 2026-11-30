@@ -1,0 +1,152 @@
+{
+  "result": {
+    "variant": "compressed_after",
+    "split": "eval_out_of_distribution",
+    "task_id": "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+    "success": 1,
+    "steps": 11,
+    "valid_actions": 11,
+    "action_validity": 1.0,
+    "actor_rollout_seconds": 6.051690561696887,
+    "communication_seconds": 0.11485629994422197,
+    "generated_tokens": 378,
+    "communication_length": 8,
+    "communication_bytes": 28672,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some egg and put it in garbagecan.",
+      "generated_text": "Thought: I need to locate an egg to complete the task of heating it and then disposing of it in the garbage can. The first step is to find an egg.\nAction: go to countertop 1",
+      "action": "go to countertop 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at countertop 1. On the countertop 1, you see a cellphone 3, a pan 1, and a peppershaker 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.6005894057452679
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at countertop 1. On the countertop 1, you see a cellphone 3, a pan 1, and a peppershaker 2.",
+      "generated_text": "Thought: I see a cellphone, a pan, and a peppershaker on countertop 1. I should not be here, but I need to check the area for the egg.\nAction: go to shelf 1",
+      "action": "go to shelf 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at shelf 1. On the shelf 1, you see a saltshaker 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.6374115403741598
+    },
+    {
+      "step": 3,
+      "observation": "Observation: You arrive at shelf 1. On the shelf 1, you see a saltshaker 2.",
+      "generated_text": "Thought: Shelf 1 only has a saltshaker. I need to continue searching for the egg.\nAction: go to shelf 2",
+      "action": "go to shelf 2",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at shelf 2. On the shelf 2, you see a papertowelroll 1, and a vase 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4043177831918001
+    },
+    {
+      "step": 4,
+      "observation": "Observation: You arrive at shelf 2. On the shelf 2, you see a papertowelroll 1, and a vase 1.",
+      "generated_text": "Thought: Shelf 2 has a papertowelroll and a vase, but no egg. I should check the last shelf.\nAction: go to shelf 3",
+      "action": "go to shelf 3",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at shelf 3. On the shelf 3, you see a vase 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4733401983976364
+    },
+    {
+      "step": 5,
+      "observation": "Observation: You arrive at shelf 3. On the shelf 3, you see a vase 2.",
+      "generated_text": "Thought: Shelf 3 has a vase, but no egg. I need to look elsewhere.\nAction: go to sinkbasin 1",
+      "action": "go to sinkbasin 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a fork 2, a spatula 2, and a spoon 3.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.40653080865740776
+    },
+    {
+      "step": 6,
+      "observation": "Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see a fork 2, a spatula 2, and a spoon 3.",
+      "generated_text": "Thought: The sink is not where I would find an egg, but I should check the area systematically.\nAction: go to garbagecan 1",
+      "action": "go to garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at garbagecan 1. On the garbagecan 1, you see a apple 2, a egg 2, and a egg 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.42414168268442154
+    },
+    {
+      "step": 7,
+      "observation": "Observation: You arrive at garbagecan 1. On the garbagecan 1, you see a apple 2, a egg 2, and a egg 1.",
+      "generated_text": "Thought: I see two eggs in the garbage can. I need to take one to complete the task.\nAction: take egg 2 from garbagecan 1",
+      "action": "take egg 2 from garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the egg 2 from the garbagecan 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4644072409719229
+    },
+    {
+      "step": 8,
+      "observation": "Observation: You pick up the egg 2 from the garbagecan 1.",
+      "generated_text": "Thought: Now that I have the egg, I need to find an appliance to heat it. The microwave is suitable for this task.\nAction: go to microwave 1",
+      "action": "go to microwave 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at microwave 1. The microwave 1 is closed.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.48884643241763115
+    },
+    {
+      "step": 9,
+      "observation": "Observation: You arrive at microwave 1. The microwave 1 is closed.",
+      "generated_text": "Thought: The microwave is closed. I need to open it to place the egg inside.\nAction: heat egg 2 with microwave 1",
+      "action": "heat egg 2 with microwave 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You heat the egg 2 using the microwave 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.41676916275173426
+    },
+    {
+      "step": 10,
+      "observation": "Observation: You heat the egg 2 using the microwave 1.",
+      "generated_text": "Thought: The egg is now heated. I should return to the garbage can to dispose of it as instructed.\nAction: go to garbagecan 1",
+      "action": "go to garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at garbagecan 1. On the garbagecan 1, you see a apple 2, and a egg 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.43755847960710526
+    },
+    {
+      "step": 11,
+      "observation": "Observation: You arrive at garbagecan 1. On the garbagecan 1, you see a apple 2, and a egg 1.",
+      "generated_text": "Thought: I am back at the garbage can with the heated egg. I should now complete the task by disposing of the egg.\nAction: put egg 2 in/on garbagecan 1",
+      "action": "move egg 2 to garbagecan 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the egg 2 to the garbagecan 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.5504396790638566
+    }
+  ]
+}

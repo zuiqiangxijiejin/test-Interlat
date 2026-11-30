@@ -1,0 +1,22 @@
+[
+  {
+    "model": "no_cot",
+    "parameter": "model.layers.0.self_attn.q_proj.weight",
+    "max_abs_delta": 0.0005011201719753444
+  },
+  {
+    "model": "cot_full",
+    "parameter": "model.layers.0.self_attn.q_proj.weight",
+    "max_abs_delta": 0.000515468418598175
+  },
+  {
+    "model": "interlat",
+    "parameter": "model.layers.0.self_attn.q_proj.weight",
+    "max_abs_delta": 0.0005787927657365799
+  },
+  {
+    "model": "compressed",
+    "parameter": "model.layers.0.self_attn.q_proj.weight",
+    "max_abs_delta": 0.0010462421923875809
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "legacy_put_command": "Nothing happens; won=False",
+  "normalized_move_command": "reward=1; won=True",
+  "source_log": "logs/grammar_control.log",
+  "applied_to": "all methods equally"
+}

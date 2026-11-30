@@ -1,0 +1,29 @@
+{
+  "variant": "no_cot",
+  "seconds": 234.64453893527389,
+  "peak_allocated_GiB": 2.883164405822754,
+  "peak_reserved_GiB": 3.271484375,
+  "splits": {
+    "eval_in_distribution": {
+      "tasks": 12,
+      "successes": 4,
+      "success_rate": 0.3333333333333333,
+      "mean_steps": 18.166666666666668,
+      "action_validity": 0.7935779816513762,
+      "mean_actor_seconds": 8.490785681875423,
+      "mean_communication_seconds": 0.0
+    },
+    "eval_out_of_distribution": {
+      "tasks": 12,
+      "successes": 3,
+      "success_rate": 0.25,
+      "mean_steps": 17.083333333333332,
+      "action_validity": 0.6878048780487804,
+      "mean_actor_seconds": 8.24116045764337,
+      "mean_communication_seconds": 0.0
+    }
+  },
+  "total_actor_rollout_seconds": 200.7833536742255,
+  "total_communication_seconds": 0.0,
+  "seconds_definition": "Wall time of the last process phase for this variant; may exclude episodes completed before resume. Per-episode timers cover every retained episode."
+}

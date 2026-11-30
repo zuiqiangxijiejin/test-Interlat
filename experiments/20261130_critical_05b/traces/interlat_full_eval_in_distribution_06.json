@@ -1,0 +1,116 @@
+{
+  "result": {
+    "variant": "interlat_full",
+    "split": "eval_in_distribution",
+    "task_id": "json_2.1.1/valid_seen/pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329/game.tw-pddl",
+    "success": 1,
+    "steps": 8,
+    "valid_actions": 8,
+    "action_validity": 1.0,
+    "actor_rollout_seconds": 3.6616232991218567,
+    "communication_seconds": 1.5422780504450202,
+    "generated_tokens": 267,
+    "communication_length": 128,
+    "communication_bytes": 458752,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a coffeetable 1, a diningtable 2, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, a sidetable 1, a sofa 1, and a tvstand 1.\n\nYour task is to: put some bowl on coffeetable.",
+      "generated_text": "Thought: I need to locate a bowl to place on the coffee table. I should scan the room for any bowls.\nAction: go to sofa 1",
+      "action": "go to sofa 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sofa 1. On the sofa 1, you see a box 1, a laptop 2, a pillow 1, a remotecontrol 3, and a remotecontrol 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.3971389262005687
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at sofa 1. On the sofa 1, you see a box 1, a laptop 2, a pillow 1, a remotecontrol 3, and a remotecontrol 2.",
+      "generated_text": "Thought: I see a box on the sofa, but no bowl. I should continue searching for a bowl.\nAction: go to sidetable 1",
+      "action": "go to sidetable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sidetable 1. On the sidetable 1, you see a pen 1, a pencil 1, a plate 3, and a statue 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.3837704826146364
+    },
+    {
+      "step": 3,
+      "observation": "Observation: You arrive at sidetable 1. On the sidetable 1, you see a pen 1, a pencil 1, a plate 3, and a statue 1.",
+      "generated_text": "Thought: There is no bowl on sidetable 1 either. I should check the other sidetable.\nAction: go to sidetable 2",
+      "action": "go to sidetable 2",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sidetable 2. On the sidetable 2, you see a curtains 1, a watch 3, and a watch 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.3727409802377224
+    },
+    {
+      "step": 4,
+      "observation": "Observation: You arrive at sidetable 2. On the sidetable 2, you see a curtains 1, a watch 3, and a watch 2.",
+      "generated_text": "Thought: Sidetable 2 doesn't have a bowl either. I should look elsewhere.\nAction: go to diningtable 1",
+      "action": "go to diningtable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at diningtable 1. On the diningtable 1, you see a houseplant 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.33357473835349083
+    },
+    {
+      "step": 5,
+      "observation": "Observation: You arrive at diningtable 1. On the diningtable 1, you see a houseplant 1.",
+      "generated_text": "Thought: Diningtable 1 doesn't have a bowl. I should check the other dining table.\nAction: go to diningtable 2",
+      "action": "go to diningtable 2",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at diningtable 2. On the diningtable 2, you see a bowl 1, a creditcard 1, a keychain 1, a newspaper 1, a plate 1, a statue 3, a tissuebox 1, and a vase 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.3623513663187623
+    },
+    {
+      "step": 6,
+      "observation": "Observation: You arrive at diningtable 2. On the diningtable 2, you see a bowl 1, a creditcard 1, a keychain 1, a newspaper 1, a plate 1, a statue 3, a tissuebox 1, and a vase 1.",
+      "generated_text": "Thought: I found a bowl on diningtable 2. I should take it so I can place it on the coffee table as instructed.\nAction: take bowl 1 from diningtable 2",
+      "action": "take bowl 1 from diningtable 2",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the bowl 1 from the diningtable 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5045368662104011
+    },
+    {
+      "step": 7,
+      "observation": "Observation: You pick up the bowl 1 from the diningtable 2.",
+      "generated_text": "Thought: Now that I have the bowl, I need to go to the coffee table to place the bowl there as per the task.\nAction: go to coffeetable 1",
+      "action": "go to coffeetable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at coffeetable 1. On the coffeetable 1, you see a book 2, a book 1, a statue 2, and a watch 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.46576742827892303
+    },
+    {
+      "step": 8,
+      "observation": "Observation: You arrive at coffeetable 1. On the coffeetable 1, you see a book 2, a book 1, a statue 2, and a watch 1.",
+      "generated_text": "Thought: I am at the coffee table. I should place the bowl here carefully, ensuring it is stable and the area is tidy.\nAction: put bowl 1 in/on coffeetable 1",
+      "action": "move bowl 1 to coffeetable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the bowl 1 to the coffeetable 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.5094612361863256
+    }
+  ]
+}

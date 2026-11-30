@@ -1,0 +1,6 @@
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 83%|████████▎ | 412/494 [00:00<00:00, 4100.01it/s]100%|██████████| 494/494 [00:00<00:00, 4089.23it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+LEGACY put candle 3 in/on toilet 1 ('Nothing happens.',) (0,) [False]
+MODERN move candle 3 to toilet 1 ('You move the candle 3 to the toilet 1.',) (1,) [True]

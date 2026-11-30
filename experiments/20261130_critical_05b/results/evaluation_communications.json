@@ -1,0 +1,122 @@
+{
+  "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350/game.tw-pddl": {
+    "plan": "To heat some tomato and put it in the fridge, you can follow these general steps:\n\n1. **Identify the Tomato**: First, you need to identify the tomato. It could be a tomato plant, a tomato from a garden, or a tomato that you have picked yourself. Once you have identified the tomato, proceed to the next step.\n\n2. **Prepare the Tomato**: Once you have identified the tomato, you need to prepare it. This involves cleaning the tomato, removing any dirt or debris, and ensuring it is clean and ready to be used.\n\n3. **Prepare the Cooking Equipment**: Next, you need to prepare the",
+    "planner_seconds": 2.056838760152459,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366/game.tw-pddl": {
+    "plan": "To put a cool mug in the coffeemachine, you can follow these general steps:\n\n1. **Identify the Mugs**: First, identify the mugs you have in the room. These are likely to be the ones you want to put in the coffeemachine.\n\n2. **Sort the Mugs**: Sort the mugs by their temperature. This will help you determine which mug is the coolest.\n\n3. **Choose the Cool Mug**: Select the mug that is the coolest. This could be the one with the highest temperature or the one that is the most recent.\n\n4. **Place the Mug**: Once you have identified",
+    "planner_seconds": 1.5137446699663997,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977/game.tw-pddl": {
+    "plan": "To examine the pillow with a desklamp, you would need to follow these steps:\n\n1. **Safety First**: Ensure that you are in a safe environment. This includes checking the room for any potential hazards or obstacles that could cause injury.\n\n2. **Access the Pillow**: Use the sidetable to access the pillow. If you are in a room with a sidetable, you can usually find it by looking for a small, flat object that is usually located near the bed or desk.\n\n3. **Inspect the Pillow**: Once you have access to the pillow, you should carefully examine it. Look for any signs of damage",
+    "planner_seconds": 1.511505818925798,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301/game.tw-pddl": {
+    "plan": "To put a clean butterknife in the dining table, you can follow these general steps:\n\n1. **Assess the Situation**: Determine where the butterknife is located in the room. It could be on a countertop, a dining table, or a drawer.\n\n2. **Prepare the Environment**: Ensure that the dining table is clean and free of any debris. If the table is not clean, you may need to clean it first.\n\n3. **Locate the butterknife**: Use your hands to carefully locate the butterknife. It might be in a drawer, on a countertop, or in a cabinet.\n\n4. **Remove the butterknife**: Care",
+    "planner_seconds": 1.4924361994490027,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010/game.tw-pddl": {
+    "plan": "To put two watches in the dresser, you can follow these general steps:\n\n1. **Identify the Watches**: First, identify the two watches you want to put in the dresser. These could be a pair of watches, a single watch, or a combination of watches.\n\n2. **Locate the Dresser**: Find the dresser in the room. The dresser is typically located on the opposite side of the room from the armchairs and other furniture.\n\n3. **Move the Watches**: Once you have identified the two watches, move them to the dresser. If you have a drawer or a cabinet, you might need to move them",
+    "planner_seconds": 1.4722881130874157,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl": {
+    "plan": "To clean some spatulas and put them on the dining table, you can follow these general steps:\n\n1. **Identify the Spatulas**: Look for the spatulas in the cabinets, drawers, and countertops. You might find several types of spatulas, such as flat spatulas, round spatulas, and curved spatulas.\n\n2. **Clean the Spatulas**: Depending on the type of spatula, you may need to clean it first. For example, if it's a flat spatula, you might need to clean it with a brush or a scrub brush. If it's a curved spatula, you might",
+    "planner_seconds": 1.4840663764625788,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329/game.tw-pddl": {
+    "plan": "To put a bowl on the coffeetable, you can follow these general steps:\n\n1. **Identify the bowl**: First, you need to identify the bowl you want to place on the coffeetable. This could be a specific bowl, a bowl of a particular type, or a bowl of a particular color.\n\n2. **Locate the bowl**: Once you have identified the bowl, look for it in the room. If it's not in a specific location, you may need to search through the furniture or the room.\n\n3. **Move the bowl**: Once you have the bowl in your hand, you can move it",
+    "planner_seconds": 1.4801723854616284,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544/game.tw-pddl": {
+    "plan": "To solve the task of putting two spraybottles in the toilet, you can follow these general steps:\n\n1. **Identify the Spraybottles**: First, identify the two spraybottles you need to place in the toilet. These are likely the spraybottles for the toilet and the bathtubbasin.\n\n2. **Locate the Spraybottles**: Once you have identified the spraybottles, locate them in the room. You can use your hands or a flashlight to find them.\n\n3. **Prepare the Spraybottles**: Before placing the spraybottles in the toilet, make",
+    "planner_seconds": 1.4865776244550943,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432/game.tw-pddl": {
+    "plan": "To put a hot mug in the coffeemachine, you can follow these steps:\n\n1. **Locate the Mugs**: First, find the mugs in the room. You can do this by looking around and checking the cabinets, drawers, and countertops.\n\n2. **Select the Mugs**: Once you have identified the mugs, select them one by one. You can do this by gently touching each mug and noting its color, size, and any other distinguishing features.\n\n3. **Prepare the Mugs**: Before putting the mug in the coffeemachine, make sure it is clean and dry. You can do this by",
+    "planner_seconds": 1.5023524556308985,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl": {
+    "plan": "To put a book in the sofa, you can follow these general steps:\n\n1. **Assess the Space**: Determine the size of the sofa and the available space around it. The sofa is likely to be a medium-sized piece of furniture, so it should be large enough to accommodate a book.\n\n2. **Choose a Suitable Book**: Select a book that is large enough to fit comfortably in the sofa. Ensure the book is not too heavy to move around.\n\n3. **Locate the Book**: Use your hands to find the book. It might be in a drawer, on a shelf, or on a table. If you can",
+    "planner_seconds": 1.4757142178714275,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949/game.tw-pddl": {
+    "plan": "To cool some bread and put it on the countertop, you can follow these steps:\n\n1. **Identify the bread**: Look for bread on the countertop. It's likely to be in one of the drawers, cabinets, or on the dining table.\n\n2. **Cool the bread**: If the bread is on the countertop, you can use a towel or a cloth to cover it. This will help to cool it down. If the bread is in a drawer or cabinet, you can use a towel or a cloth to cover it and then place it on the countertop.\n\n3. **Place the cooled bread**: Once",
+    "planner_seconds": 1.5048017390072346,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274/game.tw-pddl": {
+    "plan": "To examine the bowl with the desklamp, you would need to follow these steps:\n\n1. **Assess the Environment**: Ensure that the bowl is not damaged or contaminated. If it is, clean it thoroughly.\n\n2. **Locate the Desklamp**: Find the desklamp in the room. It is likely to be a small, handheld device with a light source.\n\n3. **Prepare the Desklamp**: Ensure that the desklamp is in good condition and is not damaged. You may need to adjust the desklamp to the correct position to ensure it is working properly.\n\n4. **Examine the",
+    "planner_seconds": 1.4943675138056278,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl": {
+    "plan": "To solve this task, you need to:\n1. Identify the cabinet containing the egg\n2. Open the cabinet to access the egg\n3. Heat the egg\n4. Place the heated egg in the garbagecan\n\nHere's a general plan to solve the task:\n\n1. Identify the cabinet containing the egg:\n   - Look around the room and identify the cabinet with the egg.\n   - You may need to use your senses to locate the cabinet, such as the sound of a cabinet opening or the smell of the egg.\n\n2. Open the cabinet to access the egg:\n   - Use your hands to open the cabinet.\n  ",
+    "planner_seconds": 1.5454508755356073,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183853_958104/game.tw-pddl": {
+    "plan": "To put a cool mug in the coffeemachine, you can follow these steps:\n\n1. Identify the mug you want to put in the coffeemachine.\n2. Find the appropriate location for the mug in the room.\n3. Open the coffeemachine and locate the appropriate compartment or drawer.\n4. Place the mug in the designated compartment or drawer.\n5. Close the coffeemachine and ensure it is secure.\n\nHere's a general plan to solve the task:\n\n1. Identify the mug: Look around the room and find a mug. It could be in a cabinet, drawer, or on a countertop.\n2. Find",
+    "planner_seconds": 1.5050884252414107,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020029_636862/game.tw-pddl": {
+    "plan": "To examine the book with the desklamp, you would need to follow these steps:\n\n1. **Identify the Book**: First, you need to determine which book you are looking for. This can be done by looking around the room and noting where the book is most likely to be found. For example, if you see a desk, you might be looking for a book on a desk.\n\n2. **Locate the Desklamp**: Next, you need to find a desklamp. Desklamps are typically found in the kitchen or bathroom, where they are used to light candles or candles. If you don't see",
+    "planner_seconds": 1.4825550615787506,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl": {
+    "plan": "To clean a soapbar and put it on the countertop, you can follow these general steps:\n\n1. **Identify the Soapbar**: First, locate the soapbar in the room. It's likely to be in a cabinet, countertop, or somewhere else where it's not being used.\n\n2. **Remove the Soapbar**: Once you've identified the soapbar, remove it from the cabinet or countertop. If it's not in a cabinet, you may need to use a towel to lift it out.\n\n3. **Clean the Soapbar**: Use soap and water to clean the soapbar. You can use a",
+    "planner_seconds": 1.479251000098884,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163240_345855/game.tw-pddl": {
+    "plan": "To solve this task, you need to find two pillows and put them in the sofa. Here's a general plan to achieve this:\n\n1. Identify the pillows: Look around the room and identify the pillows you can find. You may need to use your imagination to find them.\n\n2. Find the pillows: Once you have identified the pillows, look for them in the following locations:\n   - Armchair 1\n   - Cabinet 1\n   - Drawer 1\n   - Drawer 2\n   - Drawer 3\n   - Drawer 4\n   - Drawer 5\n   - Side table 1\n  ",
+    "planner_seconds": 1.505056177265942,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl": {
+    "plan": "To put a clean knife on the countertop, you can follow these general steps:\n\n1. **Identify the Knife**: First, identify the knife you want to place on the countertop. This could be a knife from the fridge, a knife from the drawer, or a knife from the countertop.\n\n2. **Locate the Knife**: Once you have identified the knife, locate it on the countertop. This could be in one of the drawers, on the countertop, or in the fridge.\n\n3. **Remove the Knife**: Carefully remove the knife from the countertop. This might involve using a knife scraper or",
+    "planner_seconds": 1.490402003750205,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004404_604165/game.tw-pddl": {
+    "plan": "To solve this task, you need to find a soapbottle and place it in the toilet. Here's a general plan to achieve this:\n\n1. Identify the soapbottle: Look around the room and find a soapbottle. It could be in a cabinet, countertop, sinkbasin, or toilet.\n\n2. Locate the toilet: Find the toilet in the room. It could be in a cabinet, countertop, or sinkbasin.\n\n3. Move the soapbottle to the toilet: Once you have found the toilet, move the soapbottle to it. Make sure to keep the soapbottle clean",
+    "planner_seconds": 1.4773322064429522,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-GarbageCan-424/trial_T20190909_064053_839817/game.tw-pddl": {
+    "plan": "To solve the task of putting two soap bars in the garbage can, you can follow these general steps:\n\n1. **Identify the Soap Bars**: First, identify the soap bars you need to put in the garbage can. In this case, you need two soap bars.\n\n2. **Locate the Soap Bars**: Look around the room to find the soap bars. The soap bars are likely to be found in the following locations:\n   - Cabinet 1\n   - Cabinet 2\n   - Cabinet 3\n   - Cabinet 4\n   - Countertop 1\n   - Garbagecan 1\n  ",
+    "planner_seconds": 1.4808433260768652,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": {
+    "plan": "To heat some tomato and put it in the garbage can, you can follow these steps:\n\n1. **Identify the Tomato**: First, locate the tomato in the room. Tomato is likely to be found in the fridge, countertop, or on a shelf.\n\n2. **Prepare the Tomato**: Once you have identified the tomato, you need to prepare it. This could involve washing it, peeling it, and possibly cutting it into small pieces if it's large.\n\n3. **Heat the Tomato**: To heat the tomato, you can use a microwave. Here's how you can do it:\n\n   - **Microwave the Tomato",
+    "planner_seconds": 1.4939488284289837,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190906_184021_215264/game.tw-pddl": {
+    "plan": "To put a pepper shaker on a drawer, you can follow these general steps:\n\n1. **Identify the drawer**: Look for a drawer in the room where you want to put the pepper shaker. Common drawer locations include the bottom of cabinets, on the countertop, or in a drawer in a cabinet.\n\n2. **Locate the pepper shaker**: Once you've identified the drawer, look for the pepper shaker. It's likely to be a small, cylindrical object with a handle.\n\n3. **Remove the pepper shaker**: Carefully remove the pepper shaker from the drawer. Be careful not to damage the",
+    "planner_seconds": 1.4937725057825446,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": {
+    "plan": "To put a cool tomato in the microwave, you can follow these steps:\n\n1. **Identify the Tomato**: First, identify the tomato you want to cool. This could be a fresh tomato, a frozen one, or any other type of tomato.\n\n2. **Prepare the Tomato**: Once you have identified the tomato, prepare it by washing it thoroughly to remove any dirt or debris. This step is crucial to ensure the tomato is clean and ready for cooling.\n\n3. **Cool the Tomato**: Place the tomato in a cool, dry place. This could be in a cool, dark place, such as a refrigerator or a cool,",
+    "planner_seconds": 1.4903400503098965,
+    "hidden_length": 128
+  },
+  "json_2.1.1/valid_unseen/look_at_obj_in_light-AlarmClock-None-DeskLamp-308/trial_T20190908_222917_366542/game.tw-pddl": {
+    "plan": "To examine the alarm clock with the desklamp, you would need to follow these steps:\n\n1. **Safety First**: Ensure that you are in a safe environment, such as a room with no flammable materials or hazardous materials. This is crucial to prevent any accidents.\n\n2. **Locate the Alarm Clock**: Use the desklamp to locate the alarm clock. The alarm clock is likely to be in a drawer or on a shelf, as it is usually kept in a prominent location.\n\n3. **Inspect the Alarm Clock**: Once you have located the alarm clock, use the desklamp to inspect it. Look for any",
+    "planner_seconds": 1.500794510357082,
+    "hidden_length": 128
+  }
+}

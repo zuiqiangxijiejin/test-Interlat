@@ -1,0 +1,29 @@
+{
+  "variant": "latent_truncated_k8",
+  "seconds": 234.68322664592415,
+  "peak_allocated_GiB": 2.89082670211792,
+  "peak_reserved_GiB": 3.29296875,
+  "splits": {
+    "eval_in_distribution": {
+      "tasks": 12,
+      "successes": 2,
+      "success_rate": 0.16666666666666666,
+      "mean_steps": 18.333333333333332,
+      "action_validity": 0.7818181818181819,
+      "mean_actor_seconds": 9.536077671063444,
+      "mean_communication_seconds": 0.09370782125430803
+    },
+    "eval_out_of_distribution": {
+      "tasks": 12,
+      "successes": 7,
+      "success_rate": 0.5833333333333334,
+      "mean_steps": 13.333333333333334,
+      "action_validity": 0.8625,
+      "mean_actor_seconds": 6.565348349822064,
+      "mean_communication_seconds": 0.09306707776462038
+    }
+  },
+  "total_actor_rollout_seconds": 193.2171122506261,
+  "total_communication_seconds": 2.241298788227141,
+  "seconds_definition": "Wall time of the last process phase for this variant; may exclude episodes completed before resume. Per-episode timers cover every retained episode."
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "matched_variants": 6,
+  "episodes": 144,
+  "tasks_per_variant": 24,
+  "max_steps": 20,
+  "training_losses_finite": true,
+  "training_gradients_finite": true,
+  "cuda_training_verified": true,
+  "models": "Qwen2.5-0.5B backbone in all LLM conditions",
+  "scope": "reduced-scale, single seed; 512 training, 64 validation, 12 seen + 12 unseen",
+  "excluded": "Model weights are retained on the server and not uploaded.",
+  "scope_of_validation": "Record integrity, CUDA training, finite gradients, updated backbone parameters and matched evaluation tasks; not a claim of performance superiority."
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "method": "no_cot",
+    "seconds": 277.9226967804134,
+    "steps": 256,
+    "epochs_completed": 8,
+    "best_validation_ce": 0.47177149285562336,
+    "sampled_parameter_max_delta": 0.0007577612996101379,
+    "peak_allocated_GiB": 29.97023868560791,
+    "peak_reserved_GiB": 69.400390625
+  },
+  {
+    "method": "cot_full",
+    "seconds": 297.0628730170429,
+    "steps": 256,
+    "epochs_completed": 8,
+    "best_validation_ce": 0.47247016173787415,
+    "sampled_parameter_max_delta": 0.0006549432873725891,
+    "peak_allocated_GiB": 30.8960862159729,
+    "peak_reserved_GiB": 73.240234375
+  },
+  {
+    "method": "interlat",
+    "seconds": 674.2744062710553,
+    "steps": 256,
+    "epochs_completed": 8,
+    "best_validation_ce": 0.48008021828718483,
+    "sampled_parameter_max_delta": 0.000581793487071991,
+    "peak_allocated_GiB": 40.680174827575684,
+    "peak_reserved_GiB": 77.419921875
+  },
+  {
+    "method": "compression",
+    "seconds": 586.4958004858345,
+    "steps": 64,
+    "epochs_completed": 2,
+    "best_validation_loss": 0.5726006105542183,
+    "peak_allocated_GiB": 28.13593292236328,
+    "peak_reserved_GiB": 48.849609375
+  }
+]

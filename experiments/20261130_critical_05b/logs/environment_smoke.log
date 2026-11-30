@@ -1,0 +1,13 @@
+nohup: ignoring input
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 80%|███████▉  | 395/494 [00:00<00:00, 3946.05it/s]100%|██████████| 494/494 [00:00<00:00, 3965.50it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+{"split": "eval_in_distribution", "available_games": 140, "observation": "-= Welcome to TextWorld, ALFRED! =-\n\nYou are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a sidetable 2, and a sidetable 1.\n\nYour task is to: look at alarmclock under the desklamp.", "admissible_count": 22}
+STEP_OK eval_in_distribution (0,) (False,)
+Initializing AlfredTWEnv...
+  0%|          | 0/341 [00:00<?, ?it/s] 79%|███████▉  | 270/341 [00:00<00:00, 2681.77it/s]100%|██████████| 341/341 [00:00<00:00, 2185.90it/s]
+Overall we have 134 games in split=eval_out_of_distribution
+Evaluating with 134 games
+{"split": "eval_out_of_distribution", "available_games": 134, "observation": "-= Welcome to TextWorld, ALFRED! =-\n\nYou are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 2, a desk 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a safe 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\n\nYour task is to: examine the alarmclock with the desklamp.", "admissible_count": 21}
+STEP_OK eval_out_of_distribution (0,) (False,)

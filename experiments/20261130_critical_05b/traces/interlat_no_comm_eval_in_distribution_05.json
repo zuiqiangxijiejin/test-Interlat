@@ -1,0 +1,128 @@
+{
+  "result": {
+    "variant": "interlat_no_comm",
+    "split": "eval_in_distribution",
+    "task_id": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+    "success": 1,
+    "steps": 9,
+    "valid_actions": 7,
+    "action_validity": 0.7777777777777778,
+    "actor_rollout_seconds": 4.829533478245139,
+    "communication_seconds": 0.0,
+    "generated_tokens": 330,
+    "communication_length": 0,
+    "communication_bytes": 0,
+    "failure": null,
+    "trimmed_history_pairs": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: clean some spatula and put it in diningtable.",
+      "generated_text": "Thought: I need to find a spatula to clean. The sink basin is a common place where utensils are placed for cleaning, so I should check there first.\nAction: go to sinkbasin 1",
+      "action": "go to sinkbasin 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a cup 2, a fork 2, and a knife 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.5343718649819493
+    },
+    {
+      "step": 2,
+      "observation": "Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see a cup 2, a fork 2, and a knife 1.",
+      "generated_text": "Thought: The spatula is not here at the sink basin. I should check the next sink basin to find a spatula.\nAction: go to sinkbasin 2",
+      "action": "go to sinkbasin 2",
+      "valid": false,
+      "parse_failure": "inadmissible_action",
+      "response": "Nothing happens.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.43748952727764845
+    },
+    {
+      "step": 3,
+      "observation": "Observation: Nothing happens.",
+      "generated_text": "Thought: The spatula is not on the sink basin either. I should continue searching the remaining sink basins.\nAction: go to sinkbasin 3",
+      "action": "go to sinkbasin 3",
+      "valid": false,
+      "parse_failure": "inadmissible_action",
+      "response": "Nothing happens.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.40260853338986635
+    },
+    {
+      "step": 4,
+      "observation": "Observation: Nothing happens.",
+      "generated_text": "Thought: The spatula is not on any of the sink basins. I should check the dining table for a spatula.\nAction: go to diningtable 1",
+      "action": "go to diningtable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a lettuce 3, a lettuce 2, a lettuce 1, a pan 1, a soapbottle 3, a soapbottle 2, a spatula 2, and a spoon 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.42858386039733887
+    },
+    {
+      "step": 5,
+      "observation": "Observation: You arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a lettuce 3, a lettuce 2, a lettuce 1, a pan 1, a soapbottle 3, a soapbottle 2, a spatula 2, and a spoon 2.",
+      "generated_text": "Thought: I found a spatula on the dining table. I need to pick it up so I can clean it.\nAction: take spatula 2 from diningtable 1",
+      "action": "take spatula 2 from diningtable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You pick up the spatula 2 from the diningtable 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.44893836602568626
+    },
+    {
+      "step": 6,
+      "observation": "Observation: You pick up the spatula 2 from the diningtable 1.",
+      "generated_text": "Thought: Now that I have the spatula, I need to clean it. The sink basin is the best place to do this.\nAction: go to sinkbasin 1",
+      "action": "go to sinkbasin 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a cup 2, a fork 2, and a knife 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.45270476024597883
+    },
+    {
+      "step": 7,
+      "observation": "Observation: You arrive at sinkbasin 1. On the sinkbasin 1, you see a cup 2, a fork 2, and a knife 1.",
+      "generated_text": "Thought: I'm at the sink basin with the spatula. I should use it to clean the spatula.\nAction: clean spatula 2 with sinkbasin 1",
+      "action": "clean spatula 2 with sinkbasin 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You clean the spatula 2 using the sinkbasin 1.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.4526441879570484
+    },
+    {
+      "step": 8,
+      "observation": "Observation: You clean the spatula 2 using the sinkbasin 1.",
+      "generated_text": "Thought: The spatula is now clean. I should return to the dining table to place the spatula back where it belongs.\nAction: go to diningtable 1",
+      "action": "go to diningtable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a lettuce 3, a lettuce 2, a lettuce 1, a pan 1, a soapbottle 3, a soapbottle 2, and a spoon 2.",
+      "reward": 0.0,
+      "won": false,
+      "generation_seconds": 0.42755912337452173
+    },
+    {
+      "step": 9,
+      "observation": "Observation: You arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a lettuce 3, a lettuce 2, a lettuce 1, a pan 1, a soapbottle 3, a soapbottle 2, and a spoon 2.",
+      "generated_text": "Thought: I'm back at the dining table. I should place the clean spatula back on the table.\nAction: put spatula 2 in/on diningtable 1",
+      "action": "move spatula 2 to diningtable 1",
+      "valid": true,
+      "parse_failure": null,
+      "response": "You move the spatula 2 to the diningtable 1.",
+      "reward": 1.0,
+      "won": true,
+      "generation_seconds": 0.43697832990437746
+    }
+  ]
+}

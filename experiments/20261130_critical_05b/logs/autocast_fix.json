@@ -1,0 +1,10 @@
+{
+  "invalid_attempt": "Interlat first attempt: q_proj checkpoint delta was exactly zero",
+  "cause": "autocast cached weights created under no_grad reference pass",
+  "fix": "cache_enabled=False on mixed-precision context",
+  "preserved_baselines": [
+    "no_cot",
+    "cot_full"
+  ],
+  "invalid_logs": "training_attempt1.log"
+}

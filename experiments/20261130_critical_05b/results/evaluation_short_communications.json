@@ -1,0 +1,146 @@
+{
+  "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350/game.tw-pddl": {
+    "seconds": 0.09262414276599884,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To heat some tomato and put it in"
+  },
+  "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366/game.tw-pddl": {
+    "seconds": 0.10009416937828064,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a cool mug in the coff"
+  },
+  "json_2.1.1/valid_seen/look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977/game.tw-pddl": {
+    "seconds": 0.09284659288823605,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To examine the pillow with a deskl"
+  },
+  "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301/game.tw-pddl": {
+    "seconds": 0.09709781687706709,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a clean butterknife in the dining"
+  },
+  "json_2.1.1/valid_seen/pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010/game.tw-pddl": {
+    "seconds": 0.09126152470707893,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put two watches in the dresser,"
+  },
+  "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl": {
+    "seconds": 0.0955725647509098,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To clean some spatulas and put them"
+  },
+  "json_2.1.1/valid_seen/pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329/game.tw-pddl": {
+    "seconds": 0.09150739572942257,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a bowl on the coffe"
+  },
+  "json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544/game.tw-pddl": {
+    "seconds": 0.09456642717123032,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To solve the task of putting two spray"
+  },
+  "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432/game.tw-pddl": {
+    "seconds": 0.09163783304393291,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a hot mug in the coff"
+  },
+  "json_2.1.1/valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl": {
+    "seconds": 0.09509377833455801,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a book in the sofa,"
+  },
+  "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949/game.tw-pddl": {
+    "seconds": 0.09084815997630358,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To cool some bread and put it on"
+  },
+  "json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274/game.tw-pddl": {
+    "seconds": 0.09134344942867756,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To examine the bowl with the deskl"
+  },
+  "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl": {
+    "seconds": 0.09738036245107651,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To solve this task, you need to"
+  },
+  "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183853_958104/game.tw-pddl": {
+    "seconds": 0.09189605340361595,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a cool mug in the coff"
+  },
+  "json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020029_636862/game.tw-pddl": {
+    "seconds": 0.09578440804034472,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To examine the book with the deskl"
+  },
+  "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl": {
+    "seconds": 0.09160405397415161,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To clean a soapbar and put it"
+  },
+  "json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163240_345855/game.tw-pddl": {
+    "seconds": 0.09184343088418245,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To solve this task, you need to"
+  },
+  "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl": {
+    "seconds": 0.09493011888116598,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a clean knife on the countert"
+  },
+  "json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004404_604165/game.tw-pddl": {
+    "seconds": 0.09237373992800713,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To solve this task, you need to"
+  },
+  "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-GarbageCan-424/trial_T20190909_064053_839817/game.tw-pddl": {
+    "seconds": 0.09421722684055567,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To solve the task of putting two soap"
+  },
+  "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": {
+    "seconds": 0.0911700539290905,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To heat some tomato and put it in"
+  },
+  "json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190906_184021_215264/game.tw-pddl": {
+    "seconds": 0.09300187695771456,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a pepper shaker on a"
+  },
+  "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": {
+    "seconds": 0.09115498419851065,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To put a cool tomato in the microwave"
+  },
+  "json_2.1.1/valid_unseen/look_at_obj_in_light-AlarmClock-None-DeskLamp-308/trial_T20190908_222917_366542/game.tw-pddl": {
+    "seconds": 0.09144862368702888,
+    "hidden_length": 8,
+    "full_prefix_max_abs_error": 0.0,
+    "text": "To examine the alarm clock with the des"
+  }
+}

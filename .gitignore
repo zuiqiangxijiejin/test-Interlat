@@ -1,0 +1,7 @@
+**/checkpoints/
+**/models/
+**/venv/
+*.safetensors
+*.pt
+.env
+__pycache__/
